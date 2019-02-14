@@ -48,7 +48,8 @@ inside the GPU rack.
 
 `nvidia-docker run --shm-size=128g -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=<maximum memory (RAM) allocation> -it -p <port number>:<port number> --ipc=host <docker image, e.g. ufoym/deepo:all-py36-jupyter> [Optional] bash <your bash shell script>`
 
-You can get an example `setup.sh` file [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Scripts/setup.sh)
+(You can get an example `setup.sh` file [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Scripts/setup.sh))
+
 E.g.:
 
 `nvidia-docker run --shm-size=128g -v /home/gus/storage/:/home/gus/storage --ulimit memlock=32 -it -p 8888:8888 --ipc=host ufoym/deepo:all-py36-jupyter bash ./home/gus/storage/setup.sh`
