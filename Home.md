@@ -1,7 +1,16 @@
 Welcome to the LabWiki wiki!
 # Learning Resources
+## Deep Learning Tutorials
+## Math Courses
 
 # Shared Lab Resources
 ## Server Rack
-### Accessing your account
+### [Accessing your account](https://github.com/ACRVMonash/LabWiki/wiki/Connecting-to-Server-Racks)
+### Using Docker
+### Connecting Jupyter Notebooks to Docker Containers
 ### Fan control script
+
+# Software Resources
+## Installing Eclipse
+## ROS
+## Event-Camera Software and Drivers
