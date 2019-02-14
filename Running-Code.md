@@ -50,7 +50,7 @@ inside the GPU rack.
 
 E.g.:
 
-`nvidia-docker run --shm-size=128g -v /home/gus/storage/:/storage --ulimit memlock=32 -it -p 8888:8888 --ipc=host ufoym/deepo:all-py36-jupyter bash ./storage/setup.sh`
+`nvidia-docker run --shm-size=128g -v /home/gus/storage/:/home/gus/storage --ulimit memlock=32 -it -p 8888:8888 --ipc=host ufoym/deepo:all-py36-jupyter bash ./home/gus/storage/setup.sh`
 
 3) Run Jupyter
 
