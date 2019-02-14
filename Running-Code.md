@@ -23,7 +23,7 @@ Just run a command based on 'docker run' and pass it some arguments. We'll go th
 ## Gus' Quick Start Guide
 In this section, we'll present a way you can connect to a docker environment in a way that will allow you to write and run code inside. In order to simplify the writing and running code part, we'll use a browser based IDE called 'jupyter' <TODO LINK TO JUPYTERGUIDE>.
 
-![](https://github.com/ACRVMonash/LabWiki/blob/master/Practical%20Resources/Using%20the%20GPU%20Servers/running_code_1.png)
+![](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/running_code_1.png)
 
 ### Setup
 These steps will only need to be performed once. 
