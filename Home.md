@@ -8,6 +8,7 @@ Welcome to the LabWiki wiki!
 # Shared Lab Resources
 ## Server Rack
 ### [Accessing your account](https://github.com/ACRVMonash/LabWiki/wiki/Connecting-to-Server-Racks)
+### [Running Code on the Server Rack](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code)
 ### Using Docker
 ### Connecting Jupyter Notebooks to Docker Containers
 ### Fan control script
