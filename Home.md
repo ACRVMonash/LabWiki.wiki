@@ -1,4 +1,6 @@
 Welcome to the LabWiki wiki!
+# Getting Set Up
+
 # Learning Resources
 ## Deep Learning Tutorials
 ## Math Courses
