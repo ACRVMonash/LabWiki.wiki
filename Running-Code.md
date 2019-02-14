@@ -15,7 +15,7 @@ Docker is a system that allows you to have separate virtual-machine-like environ
 At a high level, there are "images" which specify an OS version and packages. From a chosen image you'll create a "container" which is an actual running environment which you can enter into, install stuff, run code, and destroy.
 
 #### How Do I Get Images
-You can make them yourself (with a dockerfile), or you can download pre-made ones.
+You can make them yourself (with a dockerfile), or you can download premade ones.
 
 #### How Do I Make A Container
 Just run a command based on 'docker run' and pass it some arguments. We'll go through this in more detail in the section that actually tells you what code to run.
@@ -29,7 +29,7 @@ In this section, we'll present a way you can connect to a docker environment in 
 These steps will only need to be performed once. 
 1) Create an account for yourself on the GPU rack
 2) Create a folder inside the GPU rack to store your code. You'll give docker access to this folder. I just create a folder in my home directory called 'storage'
-3) Make sure you have some docker image. Some people create their own, but I think it's simpler to download a pre-made one with most of the things you'll need. One place you can obtain pre-made docker images for deep learning is here (https://github.com/ufoym/deepo). Note that a deepo image with ubuntu 16.04, python 3.6, jupyter, and all the main deep learning libraries should already be on the rack (ufoym/deepo:all-py36-jupyter)
+3) Make sure you have some docker image. Some people create their own, but I think it's simpler to download a premade one with most of the things you'll need. One place you can obtain premade docker images for deep learning is here (https://github.com/ufoym/deepo). Note that a deepo image with ubuntu 16.04, python 3.6, jupyter, and all the main deep learning libraries should already be on the rack (ufoym/deepo:all-py36-jupyter)
 4) Choose a port number. You'll use this to link from jupyter inside of the docker container through the GPU rack to your local machine. You can potentially use different numbers for these steps, but I find it simpler to choose one (e.g. 8888) that works for all stages. You'll need to choose one that nobody else in the lab is using on that GPU rack though. You can check what ports are used by docker containers by running the command 'docker container ls' inside the GPU rack.
 5) (Optional) Create a setup bash shell script that you'll run inside your container. This is a good way to install things that aren't included in the image, or to run other commands automatically. You'll need to create it inside the storage folder on the GPU rack that you intend to point the docker container to. 
 ### Steps
