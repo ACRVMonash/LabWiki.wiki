@@ -1,0 +1,20 @@
+# Server Rack Etiquette
+
+Since there are many of us having to use the same resource, there are a few rules around using the server rack.
+
+## Do not use sudo
+As a general rule (and yes, occasionally this one has to be broken) do not use commands that require you to sudo. For example, installing software, etc. Obviously, once you are inside a virtual machine or a docker container, you can go nuts, but don't install things on the actual system.
+
+## Do not interfere with others accounts
+This one is obvious, don't fiddle with other's home folders.
+
+## Check for available resources
+ You can see which GPU's are in sue with the command 
+
+`nvidia-smi`
+
+or for an updating version:
+
+`watch -n 0.5 nvidia-smi`.
+
+If you see that there are no GPUs available, you'll just have to wait or go ask someone nicely how long they still need.
