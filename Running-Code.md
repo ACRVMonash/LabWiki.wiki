@@ -76,5 +76,8 @@ E.g.:
 
 5) Finally, open a browser and go to `http://localhost:<port number>/`. You should have a jupyter instance linking to a kernel running inside the docker container on the rack! 
 
+## Killing a container
+Should you get an error message to the tune of `docker: Error response from daemon: driver failed programming external connectivity on endpoint keen_mayer (some_crazy_jumble_of_random_letters): Bind for 0.0.0.0:XXXX failed: port is already allocated.`, then there is already an instance using the port that you would like to be forwarding to your local host. In this case, you should check who or what is using the port by typing `docker container ls`. If the docker on that port belongs to someone else, you must fall on your knees to them and beg them to get rid of the instance so that you can have it. Maybe offer them your kidney. Probably though, you'll see that the utter rotter hogging your port is actually just a past instance of you, in which case you can kill the container by typing `docker stop <DOCKER_ID>`.
+
 ### This Seems Complicated!
 Maybe so. You can simplify these steps using bash aliases and including the command to run jupyter in your setup script.
