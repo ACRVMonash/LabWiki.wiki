@@ -64,7 +64,7 @@ E.g.:
 
 Note: You can also just put this line inside of your setup script to make things even faster
 
-4) Create an SSH link between your local machine and the GPU rack:
+4) Create an SSH link between your local machine and the GPU rack (enter this command on a **new** terminal running on your **local** machine):
 
 `ssh -L <port number>:0.0.0.0:<port number> <GPU rack IP>`
 
