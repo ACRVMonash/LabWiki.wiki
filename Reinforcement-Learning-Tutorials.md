@@ -18,3 +18,10 @@ https://www.coursera.org/learn/practical-rl
 **Python, Tensorflow - - Free or $60pm for certificate and grading**
 
 A set of lectures covering the basics of RL, with notebook based assignments. Nice in that it's systematic and includes quizzes and assignments. The lectures are high quality and dive into the maths. The notebooks are great for reverse-engineering.
+
+## Deep Reinforcement Learning (Thomas Simonini)
+https://simoninithomas.github.io/Deep_reinforcement_learning_Course/
+
+**Python, Tensorflow**
+
+One of the best places to get intuitive explanations of tricky concepts. The course itself is very applied, with only a small amount of maths.
