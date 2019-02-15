@@ -1,7 +1,6 @@
-This is a list of deep learning tutorials that past students have found to be useful. Please add (or remove) entries from this list.
+## Fast.ai Deep Learning 1 and 2 (FastAI, USF)
+https://course.fast.ai/
 
-| Course Name                   | Author          | Language | Description                                                                                         | Link                    | Review                                                                                                                                                                       |
-|-------------------------------|-----------------|----------|-----------------------------------------------------------------------------------------------------|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Fast.ai Deep Learning 1 and 2 | Univ. San Fran. | PyTorch  | A top down (high level first) teaching style with lots of good advice for practical implementations | https://course.fast.ai/ | Not so mathematically systematic/rigorous, but lots of good (I assume) practical advice. Very short (you could do all the lectures in around a week), lots of topics covered |
-|                               |                 |          |                                                                                                     |                         |                                                                                                                                                                              |
-|                               |                 |          |                                                                                                     |                         |                                                                                                                                                                              |
+**PyTorch - - Free**
+
+A top down (high level first) teaching style with lots of good advice for practical implementations. Not so mathematically systematic/rigorous, but lots of good practical advice. Very short - you could do all the lectures in around a week, and lots of topics get covered
