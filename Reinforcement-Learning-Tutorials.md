@@ -22,6 +22,6 @@ A set of lectures covering the basics of RL, with notebook based assignments. Ni
 ## Deep Reinforcement Learning (Thomas Simonini)
 https://simoninithomas.github.io/Deep_reinforcement_learning_Course/
 
-**Python, Tensorflow**
+**Python, Tensorflow - - Free**
 
 One of the best places to get intuitive explanations of tricky concepts. The course itself is very applied, with only a small amount of maths.
