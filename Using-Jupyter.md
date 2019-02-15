@@ -26,9 +26,9 @@ You can start by creating a file (New -> Python 3). You should see a new page bu
 ### Modes
 Very basically, there are two different "modes" in jupyter, 'edit mode' and 'control mode'. If you select a cell, if the border is green you're in edit mode, or if it's blue you're in command mode. 
 
-Edit mode just means that what you type will appear as text in the cell. You can switch to edit mode by either clicking inside a cell or pressing 'enter'. 
+Edit mode just means that what you type will appear as text in the cell. You can switch to edit mode by either clicking inside a cell or pressing `Enter`. 
 
-Command mode means that your keystrokes will be interpreted ads hotkeys. You can enter command mode by pressing the 'escape' key.
+Command mode means that your keystrokes will be interpreted ads hotkeys. You can enter command mode by pressing `Esc`.
 
 If you click on the inside of the cell, you'll enter 'edit mode' and you can type some python code. Press `Shift + Enter` to run the cell (and create a new cell underneath). Any plots or prints will appear below the cell that executed the code. Also, if the last line in a cell returns a some value that is not stored, this will automatically get printed. E.g. try typing this into a cell:
 ```
