@@ -14,7 +14,7 @@ If you enable nbextensions before you start jupyter (see the end of this page) y
 ### Pros
 - Jupyter is a pretty good IDE
 - Lots of courses and tutorials are written in jupyter, so familiarity with it will make these resources more accessible
-- Jupyter is widely used in cloud computing (e.g. google colab, beaker)
+- Jupyter is widely used as a front end in cloud computing (e.g. google colab, beaker)
 - It's easy to manage different python instances (and packages) with conda environments
 
 ### Cons
