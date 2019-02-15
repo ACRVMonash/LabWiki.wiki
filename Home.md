@@ -7,6 +7,8 @@ Welcome to the LabWiki wiki!
 
 [Reinforcement learning](https://github.com/ACRVMonash/LabWiki/wiki/Reinforcement-Learning-Tutorials)
 
+[Bayesian Machine Learning](https://github.com/ACRVMonash/LabWiki/wiki/Bayesian-Machine-Learning-Tutorials)
+
 ### Math Courses
 
 # Shared Lab Resources
