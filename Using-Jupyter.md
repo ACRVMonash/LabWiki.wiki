@@ -4,7 +4,7 @@ Say you've followed the steps detailed in the guide for [Running Code on the Ser
 
 So what now?
 
-A great detailed guide to jupyter can be found here (https://lectures.quantecon.org/py/getting_started.html#Jupyter-Notebooks). What follows is a quick-and-dirty guide.
+A great detailed guide to jupyter can be found [here](https://lectures.quantecon.org/py/getting_started.html#Jupyter-Notebooks). What follows is a quick-and-dirty guide.
 
 ## Some context
 Jupyter is a pretty handy browser based IDE. It allows you create code cells, which you can execute one-by one in any order or sequentially (top to bottom). It also supports markdown cells (which can include Latex!) which don't execute. This makes it very well suited to pedagogical code or presentations, since you can use markdown cells to add detailed code comments (with equations) or even write guides and full textbooks with interactive code blocks. The code can be downloaded as a python file, or exported to PDF/Latex.
