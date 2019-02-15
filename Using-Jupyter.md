@@ -40,7 +40,7 @@ The string `"blah blah" should appear below the cell, like so.
 ![](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/jupyter_2.png)
 
 ### Useful Command Mode Hotkeys
-You can view all hotkeys in 'Help -> Keyboard Shortcuts'
+You can view all hotkeys in 'Help -> Keyboard Shortcuts'. Here are the most common ones I use.
 - `Enter` - Switch to edit mode
 - `Shift + Enter` - Run cell and select cell below, creating new cell if none exists. Note, you can also use this in edit mode.
 - `m` - Change cell to markdown
