@@ -1,4 +1,3 @@
-# Running Code
 ## Basics
 
 Once you've connected to the remote server using SSH, you can start running code. You have a a few options here. You can;
