@@ -1,5 +1,4 @@
 Welcome to the LabWiki wiki!
-# Getting Set Up
 
 # Learning Resources
 ### Machine Learning
