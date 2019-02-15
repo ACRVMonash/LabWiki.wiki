@@ -21,7 +21,7 @@ If you enable nbextensions before you start jupyter (see the end of this page) y
 - Jupyter doesn't have sophisticated debugging or variable explorers like more traditional IDEs
 
 ## Getting Started
-You can start by creating a file (new -> Python 3). You should see a new page bunch of controls at the top and a single code cell.
+You can start by creating a file (New -> Python 3). You should see a new page bunch of controls at the top and a single code cell.
 
 ### Modes
 Very basically, there are two different "modes" in jupyter, 'edit mode' and 'control mode'. If you select a cell, if the border is green you're in edit mode, or if it's blue you're in command mode. 
