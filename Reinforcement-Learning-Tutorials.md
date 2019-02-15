@@ -1,4 +1,4 @@
-# Reinforcement Learning Resources
+# Reinforcement Learning Tutorials
 ## Spinning Up (Open AI)
 https://spinningup.openai.com/en/latest/index.html
 
