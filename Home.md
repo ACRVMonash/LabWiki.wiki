@@ -2,7 +2,9 @@ Welcome to the LabWiki wiki!
 # Getting Set Up
 
 # Learning Resources
-## Deep Learning Tutorials
+## Machine Learning
+### [Deep Learning](https://github.com/ACRVMonash/LabWiki/wiki/Deep-Learning-Tutorials)
+### [Reinforcement learning](https://github.com/ACRVMonash/LabWiki/wiki/Reinforcement-Learning-Tutorials)
 ## Math Courses
 
 # Shared Lab Resources
