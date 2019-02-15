@@ -42,9 +42,9 @@ inside the GPU rack.
 
 ### Steps
 
-1) SSH into the GPU rack
+1) **SSH into the GPU rack**
 
-2) Run the following command (inside the rack):
+2) **Run the following command (inside the rack):**
 
 `nvidia-docker run --shm-size=128g -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=<maximum memory (RAM) allocation> -it -p <port number>:<port number> --ipc=host <docker image, e.g. ufoym/deepo:all-py36-jupyter> [Optional] bash <your bash shell script>`
 
@@ -56,7 +56,7 @@ E.g.:
 
 To be clear here, the line `/home/gus/storage/:/storage` maps the folder `/home/gus/storage` on the server rack to a folder `/storage` that lives inside the docker container. Anything you put in this folder will be visible to both your profile on the rack as well as to the docker container.
 
-3) Run Jupyter
+3) **Run Jupyter**
 
 `jupyter notebook --no-browser --ip=0.0.0.0 --port=<port number> --allow-root --NotebookApp.token= --notebook-dir=<storage location inside the docker container>`
 
@@ -66,7 +66,9 @@ E.g.:
 
 Note: You can also just put this line inside of your setup script to make things even faster
 
-4) Create an SSH link between your local machine and the GPU rack (enter this command on a **new** terminal running on your **local** machine):
+4) **Create an SSH link between your local machine and the GPU rack**
+
+**N.B:** Enter this command on a **new** terminal running on your **local** machine):
 
 `ssh -L <port number>:0.0.0.0:<port number> <GPU rack IP>`
 
@@ -74,7 +76,7 @@ E.g.:
 
 `ssh -L 8888:0.0.0.0:8888 130.194.248.70`
 
-5) Finally, open a browser and go to `http://localhost:<port number>/`. You should have a jupyter instance linking to a kernel running inside the docker container on the rack! 
+5) **Finally, open a browser and go to `http://localhost:<port number>/`.** You should have a jupyter instance linking to a kernel running inside the docker container on the rack! 
 
 ## Killing a container
 Should you get an error message to the tune of `docker: Error response from daemon: driver failed programming external connectivity on endpoint keen_mayer (some_crazy_jumble_of_random_letters): Bind for 0.0.0.0:XXXX failed: port is already allocated.`, then there is already an instance using the port that you would like to be forwarding to your local host. In this case, you should check who or what is using the port by typing `docker container ls`. If the docker on that port belongs to someone else, you must fall on your knees to them and beg them to get rid of the instance so that you can have it. Maybe offer them your kidney. Probably though, you'll see that the utter rotter hogging your port is actually just a past instance of you, in which case you can kill the container by typing `docker stop <DOCKER_ID>`.
