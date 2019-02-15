@@ -22,9 +22,7 @@ Welcome to the LabWiki wiki!
  
 [Running Code on the Server Rack](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code)
 
-Using Docker
-
-Connecting Jupyter Notebooks to Docker Containers
+[Using Jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)
 
 GPU Rack Fan Control
 
