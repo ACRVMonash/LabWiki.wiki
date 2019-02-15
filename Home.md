@@ -24,6 +24,8 @@ Welcome to the LabWiki wiki!
 
 [Using Jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)
 
+[Using Docker](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker)
+
 GPU Rack Fan Control
 
 # Software Resources
