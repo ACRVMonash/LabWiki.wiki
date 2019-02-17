@@ -65,23 +65,10 @@ E.g.:
 
 Note: You can also just put this line inside of your setup script to make things even faster
 
-4) **Create an SSH link between your local machine and the GPU rack**
-
-**N.B:** Enter this command on a **new** terminal running on your **local** machine):
-
-`ssh -L <port number>:0.0.0.0:<port number> <GPU rack IP>`
-
-E.g.:
-
-`ssh -L 8888:0.0.0.0:8888 130.194.248.70`
-
-5) **Finally, open a browser and go to `http://localhost:<port number>/`.** You should have a jupyter instance linking to a kernel running inside the docker container on the rack! 
-
-## Exiting the container
-When no processes are running inside the container, it will stop itself. This means that if you type 'exit' or press `Ctrl + C` in the terminal inside the container, then the thing that was running (bash) will stop and the container will stop. 
+4) Start a browser and go to `http://twd-gx1.eng.monash.edu:<port number>/`. You can even do this from home, but you'll need to be connected to the Monash VPN.
 
 ## Killing a container
-Should you get an error message to the tune of `docker: Error response from daemon: driver failed programming external connectivity on endpoint (some_crazy_jumble_of_random_letters): Bind for 0.0.0.0:XXXX failed: port is already allocated.`, then there is already an instance using the port that you would like to be forwarding to your local host. In this case, you should check who or what is using the port by typing `docker container ls`. If the docker on that port belongs to someone else, you must fall on your knees to them and beg them to get rid of the instance so that you can have it. Maybe offer them your kidney. Probably though, you'll see that the utter rotter hogging your port is actually just a past instance of you, in which case you can stop the container by typing `docker stop <CONTAINER ID>` and if you don't think you'll need to use the container again use `docker rm <CONTAINER ID>
+Should you get an error message to the tune of `docker: Error response from daemon: driver failed programming external connectivity on endpoint (some_crazy_jumble_of_random_letters): Bind for 0.0.0.0:XXXX failed: port is already allocated.`, then there is already an instance using the port that you would like to be forwarding to your local host. In this case, you should check who or what is using the port by typing `docker container ls`. If the docker on that port belongs to someone else, you must fall on your knees to them and beg them to get rid of the instance so that you can have it. Maybe offer them your kidney. Probably though, you'll see that the utter rotter hogging your port is actually just a past instance of you, in which case you can stop the container by typing `docker stop <CONTAINER ID>`. If you don't think you'll need to use the container again use `docker rm <CONTAINER ID>
 
 ## Opening an existing container
 Maybe you left your PC suspended overnight and now your SSH connection has dropped out. But when you look at the currently running containers, you see your instance from yesterday up and running. Just SSH back into the server rack and from there type `docker exec -it "id of running container" bash` to reconnect.
