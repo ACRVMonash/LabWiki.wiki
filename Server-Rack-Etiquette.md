@@ -15,7 +15,7 @@ This one is obvious, don't fiddle with other's home folders.
 
 or for an updating version:
 
-`watch -n 0.5 nvidia-smi`.
+`watch -n 0.5 nvidia-smi`
 
 If you see that there are no GPUs available, you'll just have to wait or go ask someone nicely how long they still need.
 
