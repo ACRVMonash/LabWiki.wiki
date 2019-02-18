@@ -20,7 +20,7 @@ You can make them yourself (with a dockerfile), or you can download premade ones
 Just run a command based on 'docker run' and pass it some arguments. We'll go through this in more detail in the section that actually tells you what code to run.
 
 ## Gus' Quick Start Guide
-In this section, we'll present a way you can connect to a docker environment in a way that will allow you to write and run code inside. In order to simplify the writing and running code part, we'll use a browser based IDE called 'jupyter' <TODO LINK TO JUPYTERGUIDE>.
+In this section, we'll present a way you can connect to a docker environment in a way that will allow you to write and run code inside. In order to simplify the writing and running code part, we'll use a browser based IDE called '[jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)'.
 
 ![](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/running_code_1.png)
 
@@ -37,7 +37,7 @@ These steps will only need to be performed once.
 `docker container ls` 
 inside the GPU rack.
 
-5) Find the number associated with your user account in `/etc/passwd` on the GPU rack. This is to link to the docker image, so that any processes you run show u as belonging to you. The easiest way to get this number is to run the following command from your home directory on the GPU rack: `grep -i '^<YOUR USERNAME>' ../../etc/passwd`. This should print any lines in the `passwd` file that begin with your username. E.g. for me this is `grep -i '^gus' ../../etc/passwd`. Running this command prints out the following: `gus:x:1016:1018:,,,:/home/gus:/bin/bash`. The first number following your username (1016 in my case) is the number you want. From now on we'll call this your <USER NUMBER>.
+5) Find the number associated with your user account in `/etc/passwd` on the GPU rack. This is to link to the docker image, so that any processes you run show u as belonging to you. The easiest way to get this number is to run the following command from your home directory on the GPU rack: `grep -i '^<YOUR USERNAME>' ../../etc/passwd`. This should print any lines in the `passwd` file that begin with your username. E.g. for me this is <br/> `grep -i '^gus' ../../etc/passwd`<br/>Running this command prints out the following:<br/>`gus:x:1016:1018:,,,:/home/gus:/bin/bash`<br/>The first number following your username (1016 in my case) is the number you want. From now on we'll call this your \<USER NUMBER\>.
 
 6) (Optional) Create a setup bash shell script that you'll run inside your container. This is a good way to install things that aren't included in the image, or to run other commands automatically. You'll need to create it inside the storage folder on the GPU rack that you intend to point the docker container to. 
 
@@ -45,26 +45,17 @@ inside the GPU rack.
 
 1) **SSH into the GPU rack**
 
-2) **Run the following command (inside the rack):**
-
-`nvidia-docker run --shm-size=128g  -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USER NUMBER>:<USER NUMBER> -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=<maximum memory (RAM) allocation> -it -p <PORT NUMBER>:<PORT NUMBER> --ipc=host <docker image, e.g. ufoym/deepo:all-py36-jupyter> [Optional] bash <your bash shell script>`
-
-(You can get an example `setup.sh` file [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Scripts/setup.sh))
-
-E.g.:
-
-`nvidia-docker run --shm-size=128g  -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user 1016:1016 -v /home/gus/storage/:/storage --ulimit memlock=32 -it -p 8888:8888 --ipc=host ufoym/deepo:all-py36-jupyter bash ./storage/setup.sh`
-
+2) **Run the following command (inside the rack):**<br/>
+`nvidia-docker run --shm-size=128g  -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USER NUMBER>:<USER NUMBER> -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=<maximum memory (RAM) allocation> -it -p <PORT NUMBER>:<PORT NUMBER> --ipc=host <docker image, e.g. ufoym/deepo:all-py36-jupyter> [Optional] bash <your bash shell script>`<br/>
+**Note**:You can get an example `setup.sh` file [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Scripts/setup.sh))<br/><br/>
+E.g.:<br/>
+`nvidia-docker run --shm-size=128g  -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user 1016:1016 -v /home/gus/storage/:/storage --ulimit memlock=32 -it -p 8888:8888 --ipc=host ufoym/deepo:all-py36-jupyter bash ./storage/setup.sh`<br/><br/>
 To be clear here, the line `/home/gus/storage/:/storage` maps the folder `/home/gus/storage` on the server rack to a folder `/storage` that lives inside the docker container. Anything you put in this folder will be visible to both your profile on the rack as well as to the docker container.
 
-3) **Run Jupyter**
-
-`jupyter notebook --no-browser --ip=0.0.0.0 --port=<port number> --allow-root --NotebookApp.token= --notebook-dir=<storage location inside the docker container>`
-
-E.g.:
-
-`jupyter notebook --no-browser --ip=0.0.0.0 --port=8888 --allow-root --NotebookApp.token= --notebook-dir='/storage'`
-
+3) **Run Jupyter**<br/>
+`jupyter notebook --no-browser --ip=0.0.0.0 --port=<port number> --allow-root --NotebookApp.token= --notebook-dir=<storage location inside the docker container>`<br/>
+E.g.:<br/>
+`jupyter notebook --no-browser --ip=0.0.0.0 --port=8888 --allow-root --NotebookApp.token= --notebook-dir='/storage'`<br/>
 Note: You can also just put this line inside of your setup script to make things even faster
 
 4) Start a browser and go to `http://twd-gx1.eng.monash.edu:<port number>/`. You can even do this from home, but you'll need to be connected to the Monash VPN.
