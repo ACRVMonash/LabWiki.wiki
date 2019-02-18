@@ -19,4 +19,6 @@ or for an updating version:
 
 If you see that there are no GPUs available, you'll just have to wait or go ask someone nicely how long they still need.
 
-## If you use docker, run process from your account so that we know who is using what resources
+## If you use docker
+1) Make run process from your account so that we know who is using what resources. See [here](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code) for specific instructions
+2) Clean up after yourself. If you are never going to use some docker container or image again, destroy it.
