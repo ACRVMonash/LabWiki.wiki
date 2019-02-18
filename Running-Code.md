@@ -37,7 +37,9 @@ These steps will only need to be performed once.
 `docker container ls` 
 inside the GPU rack.
 
-5) (Optional) Create a setup bash shell script that you'll run inside your container. This is a good way to install things that aren't included in the image, or to run other commands automatically. You'll need to create it inside the storage folder on the GPU rack that you intend to point the docker container to. 
+5) Find the number associated with your user account in `/etc/passwd` on the GPU rack. This is to link to the docker image, so that any processes you run show u as belonging to you. The easiest way to get this number is to run the following command from your home directory on the GPU rack: `grep -i '^<YOUR USERNAME>' ../../etc/passwd`. This should print any lines in the `passwd` file that begin with your username. E.g. for me this is `grep -i '^gus' ../../etc/passwd`. Running this command prints out the following: `gus:x:1016:1018:,,,:/home/gus:/bin/bash`. The first number following your username (1016 in my case) is the number you want. From now on we'll call this your <USER NUMBER>.
+
+6) (Optional) Create a setup bash shell script that you'll run inside your container. This is a good way to install things that aren't included in the image, or to run other commands automatically. You'll need to create it inside the storage folder on the GPU rack that you intend to point the docker container to. 
 
 ### Steps
 
@@ -45,13 +47,13 @@ inside the GPU rack.
 
 2) **Run the following command (inside the rack):**
 
-`nvidia-docker run --shm-size=128g -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=<maximum memory (RAM) allocation> -it -p <port number>:<port number> --ipc=host <docker image, e.g. ufoym/deepo:all-py36-jupyter> [Optional] bash <your bash shell script>`
+`nvidia-docker run --shm-size=128g  -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USER NUMBER>:<USER NUMBER> -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=<maximum memory (RAM) allocation> -it -p <PORT NUMBER>:<PORT NUMBER> --ipc=host <docker image, e.g. ufoym/deepo:all-py36-jupyter> [Optional] bash <your bash shell script>`
 
 (You can get an example `setup.sh` file [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Scripts/setup.sh))
 
 E.g.:
 
-`nvidia-docker run --shm-size=128g -v /home/gus/storage/:/storage --ulimit memlock=32 -it -p 8888:8888 --ipc=host ufoym/deepo:all-py36-jupyter bash ./storage/setup.sh`
+`nvidia-docker run --shm-size=128g  -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user 1016:1016 -v /home/gus/storage/:/storage --ulimit memlock=32 -it -p 8888:8888 --ipc=host ufoym/deepo:all-py36-jupyter bash ./storage/setup.sh`
 
 To be clear here, the line `/home/gus/storage/:/storage` maps the folder `/home/gus/storage` on the server rack to a folder `/storage` that lives inside the docker container. Anything you put in this folder will be visible to both your profile on the rack as well as to the docker container.
 
