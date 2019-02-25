@@ -15,7 +15,9 @@ This one is obvious, don't fiddle with other's home folders.
 
 or for an updating version:
 
-`watch -n 0.5 nvidia-smi`
+`watch -n 5 nvidia-smi`
+
+The argument passed to '-n' is the refresh rate in seconds. Try not to use anything lower than 2 to avoid high cpu burden. 
 
 If you see that there are no GPUs available, you'll just have to wait or go ask someone nicely how long they still need.
 
