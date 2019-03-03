@@ -11,8 +11,8 @@ If you are developing CUDA kernels, it is nice to be able to use Nsight Eclipse 
 7. File -> New -> File
 8. Enter a file name (fileName.cu) and click Finish.
 9. Write some code (eg 
-`
-#include <stdio.h>
+
+`#include <stdio.h>
 
 int main(int argc, char **argv) {
 
