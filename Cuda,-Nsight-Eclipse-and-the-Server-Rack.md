@@ -16,3 +16,10 @@ int main(int argc, char **argv) {
 	printf("Hello!");
 	return 0;
 }`)
+10. Right click on the project folder and click on properties.
+11. Build -> Target Syatem. Confirm the remote system details.
+12. Build the project locally. (Can use the hammer icon).
+13. Right click on the project folder. Properties -> Run/Debug Settings -> Edit. Go to remote tab. Choose remote connection as local. Select ‘upload local executable’. Browse the path of the executable from your local system.
+14. Go to local tab and provide the path of the file containing main function. Click Apply / OK.
+15. Right click on the project folder. Run As -> Remote C/C++ application.
+16. Check the result in the console.
