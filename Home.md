@@ -31,5 +31,6 @@ GPU Rack Fan Control
 # Software Resources
 ### IDEs
 Installing Eclipse
+[Cuda, Nsight Eclipse and the Server Rack](https://github.com/ACRVMonash/LabWiki/wiki/Cuda,-Nsight-Eclipse-and-the-Server-Rack)
 ### ROS
 ### Event-Camera Software and Drivers
