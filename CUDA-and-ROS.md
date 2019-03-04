@@ -42,8 +42,8 @@ add_custom_target(headers SOURCES ${LibFiles})
 cs_install()
 ```
 
-##package.xml
-Since we have basically no dependencies here, our package.xml is very empty. Have a look at the catkin-simple wiki page for more help with this.
+## package.xml
+Since we have basically no dependencies here, our package.xml is very empty. Have a look at the [catkin-simple](https://github.com/ACRVMonash/LabWiki/wiki/Catkin-Simple) wiki page for more help with this.
 ```
 <?xml version="1.0"?>
 <package format="2">
