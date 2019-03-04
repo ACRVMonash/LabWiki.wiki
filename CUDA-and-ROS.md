@@ -60,3 +60,72 @@ Since we have basically no dependencies here, our package.xml is very empty. Hav
 
 </package>
 ```
+
+## hello.cu
+
+This is the actual code that will run.
+```
+#include <ros/ros.h>
+#include <cuda.h>
+#include <cuda_runtime.h>
+#include <iostream>
+
+const int N = 7;
+const int blocksize = 7;
+
+__global__
+void hello(char *a, int *b)
+{
+  a[threadIdx.x] += b[threadIdx.x];
+}
+
+int testmain()
+{
+  char a[N] = "Hello ";
+  int b[N] = {15, 10, 6, 0, -11, 1, 0};
+
+  char *ad;
+  int *bd;
+  const int csize = N*sizeof(char);
+  const int isize = N*sizeof(int);
+
+  printf("%s", a);
+
+  cudaMalloc( (void**)&ad, csize );
+  cudaMalloc( (void**)&bd, isize );
+  cudaMemcpy( ad, a, csize, cudaMemcpyHostToDevice );
+  cudaMemcpy( bd, b, isize, cudaMemcpyHostToDevice );
+
+  dim3 dimBlock( blocksize, 1 );
+  dim3 dimGrid( 1, 1 );
+  hello<<<dimGrid, dimBlock>>>(ad, bd);
+  cudaMemcpy( a, ad, csize, cudaMemcpyDeviceToHost );
+  cudaFree( ad );
+
+  printf("%s using CUDA\n", a);
+  return EXIT_SUCCESS;
+}
+
+int main(int argc, char** argv)
+{
+  ros::init(argc, argv, "hello");
+  ros::NodeHandle nh;
+	ROS_INFO_STREAM("Hello world! using ROS");
+	std::cout << "Hello world! using STL" << std::endl;
+	testmain();
+  return 0;
+}
+```
+## Building it all
+To build this, navigate to your project folder (which should be in your catkin workspace in the folder `src`, for example `/home/student/catkin_ws/src/cuda_test/`) and type `catkin build --this`. It should compile fine. The executable will be placed in the folder `/home/student/catkin_ws/devel/lib/cuda_test`.
+
+## Running it all
+To run all of this, you will first have to type `roscore` into a terminal window. Then, in a _new_ terminal window, navigate to your executable using `cd /home/student/catkin_ws/devel/lib/cuda_test`. Then type `./cuda_test` to run it.
+
+You should see the output 
+```
+[ INFO] [1551662050.441073148]: Hello world! using ROS
+Hello world! using STL
+Hello World! using CUDA
+```
+When you run this.
