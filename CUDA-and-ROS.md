@@ -1,0 +1,41 @@
+# CUDA and ROS
+
+Using CUDA and ROS together is actually pretty easy. This guide assumes that you are using catkin as your build system. You will also need to be using [catkin simple](https://github.com/catkin/catkin_simple) to create your CMake file, though I would strongly recommend doing this anyways, since it will make your life so much easier.
+
+## CMakeLists.txt
+
+```
+cmake_minimum_required(VERSION 2.8.3)
+project(cuda_test)
+set(CMAKE_CUDA_COMPILER  /usr/local/cuda-9.1/bin/nvcc)
+
+find_package(catkin_simple REQUIRED)
+find_package(CUDA REQUIRED)
+
+catkin_simple()
+
+#Here you can set any ncvv compiler flags, if you so wish
+#SET(CUDA_NVCC_FLAGS "${CUDA_NVCC_FLAGS} -DMY_DEF=1")
+
+#Here you can set any gcc/cmake compiler flags, if you so wish
+SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std=c++11 -O3")
+
+#Add all of your sources here
+cuda_add_executable(
+  cuda_test_cu
+  src/hello.cu
+)
+
+#Link the executable to the necessary libs
+target_link_libraries(
+   cuda_test_cu
+   ${catkin_LIBRARIES}
+   ${CUDA_LIBRARIES}
+)
+
+# CMake Indexing
+FILE(GLOB_RECURSE LibFiles "include/*")
+add_custom_target(headers SOURCES ${LibFiles})
+
+cs_install()
+```
