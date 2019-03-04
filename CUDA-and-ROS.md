@@ -2,8 +2,10 @@
 
 Using CUDA and ROS together is actually pretty easy. This guide assumes that you are using catkin as your build system. You will also need to be using [catkin simple](https://github.com/catkin/catkin_simple) to create your CMake file, though I would strongly recommend doing this anyways, since it will make your life so much easier.
 
-## CMakeLists.txt
+The following setup is illustrated through a simple Hello World example. In your project folder, the files ``CMakeLists.txt`` and ``package.xml``. Then create a folder called ``src`` and inside there a file called ``hello.cu``.
 
+## CMakeLists.txt
+This is a bare-bones CMakeLists example of how CUDA and ROS can be cross-compiled.
 ```
 cmake_minimum_required(VERSION 2.8.3)
 project(cuda_test)
