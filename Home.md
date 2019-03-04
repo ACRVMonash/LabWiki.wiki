@@ -34,7 +34,7 @@ Installing Eclipse
 
 [Cuda, Nsight Eclipse and the Server Rack](https://github.com/ACRVMonash/LabWiki/wiki/Cuda,-Nsight-Eclipse-and-the-Server-Rack)
 ### ROS
-[Using ROS and CUDA](https://github.com/ACRVMonash/LabWiki/wiki/CUDA-and-ROS)
+[Using ROS and CUDA Together](https://github.com/ACRVMonash/LabWiki/wiki/CUDA-and-ROS)
 ### CUDA
-[Using ROS and CUDA](https://github.com/ACRVMonash/LabWiki/wiki/CUDA-and-ROS)
+[Using ROS and CUDA Together](https://github.com/ACRVMonash/LabWiki/wiki/CUDA-and-ROS)
 ### Event-Camera Software and Drivers
