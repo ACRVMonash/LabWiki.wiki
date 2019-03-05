@@ -131,3 +131,13 @@ Hello world! using STL
 Hello World! using CUDA
 ```
 When you run this.
+
+## In Eclipse
+You can [eclipsify](https://github.com/ethz-asl/eclipsify) this project now, however Eclipse will not recognize CUDA keywords such as ``__global__``. In order to get it to autocorrect CUDA, you will need to change the project properties:
+
+1: In C/C++ build -> Environment ->
+
+    Add -> Name: "PATH" Value: "/usr/local/cuda/bin" -> OK
+    Select PATH -> Edit -> Value: change ";/usr/local/cuda/bin" to ":/usr/local/cuda/bin"
+
+2: Window -> Preferences -> in C/C++ -> File Types -> New -> enter "*.cu" and select "C++ Source File"
