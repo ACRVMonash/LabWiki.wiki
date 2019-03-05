@@ -140,4 +140,6 @@ You can [eclipsify](https://github.com/ethz-asl/eclipsify) this project now, how
     Add -> Name: "PATH" Value: "/usr/local/cuda/bin" -> OK
     Select PATH -> Edit -> Value: change ";/usr/local/cuda/bin" to ":/usr/local/cuda/bin"
 
-2: Window -> Preferences -> in C/C++ -> File Types -> New -> enter "*.cu" and select "C++ Source File"
+2: Window -> Preferences -> in C/C++ -> File Types -> New -> 
+
+    enter "*.cu" and select "C++ Source File"
