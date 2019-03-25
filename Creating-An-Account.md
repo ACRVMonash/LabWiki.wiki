@@ -1,4 +1,4 @@
-To use the GPU racks, you'll need an account on the machine that you can connect to. Youll need to get someone who already has an account to help you here.
+To use the GPU racks, you'll need an account on the machine that you can connect to. You'll need to get someone who already has an account **with root access* to help you here.
 
 **Steps**
 
