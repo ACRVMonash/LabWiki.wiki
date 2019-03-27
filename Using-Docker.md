@@ -26,6 +26,13 @@ Try not to let a huge backlog of stopped containers build up. If you stop a cont
 You can create images through a dockerfile, by pulling them from the internet, and by using `docker commit`.
 ### Dockerfiles
 I don't understand this; maybe talk to Alan or google it if you definitely want to do this
-### `docker pull`
+### Pulling from the internet (`docker pull`)
 This is the process described in the [guide for running code](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code). Simply find some docker image you want to use, e.g. on Docker Hub, and use `docker pull <image>`. 
-### `docker commit`
+### Creating images from containers (`docker commit`)
+This is my favorite way to create images. Say you have a running container with some new packages installed. You can create an image from this container by using `docker commit <container ID> <image name>`. If you look at the images (`docker image ls`) you should see your new image with some tag (e.g. 'latest'). You can create a new container by using the same command as outlined in the code running guide:
+
+`nvidia-docker run --shm-size=128g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USER NUMBER>:<USER NUMBER> -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=-1 -it -p <PORT NUMBER>:<PORT NUMBER> --ipc=host <your docker image>`
+
+E.g. 
+
+`nvidia-docker run --shm-size=128g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user 1016:1016 -v home/gus:/home/gus --ulimit memlock=-1 -it -p 8888:8888 --ipc=host gusml:latest bash ./storage/setup.sh`
