@@ -50,7 +50,7 @@ inside the GPU rack.
 **Note**:You can get an example `setup.sh` file [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Scripts/setup.sh))<br/><br/>
 E.g.:<br/>
 `nvidia-docker run --shm-size=128g  -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user 1016:1016 -v home/gus:/home/gus --ulimit memlock=-1 -it -p 8888:8888 --ipc=host ufoym/deepo:all-py36-jupyter bash ./storage/setup.sh`<br/><br/>
-To be clear here, the line `/home/gus/storage/:/storage` maps the folder `/home/gus/storage` on the server rack to a folder `/storage` that lives inside the docker container. Anything you put in this folder will be visible to both your profile on the rack as well as to the docker container.
+To be clear here, the line `home/gus:/home/gus` maps the folder `/home/gus` on the server rack to a folder `/home/gus` that lives inside the docker container. Anything you put in this folder will be visible to both your profile on the rack as well as to the docker container.
 
 3) **Run Jupyter**<br/>
 `jupyter notebook --no-browser --ip=0.0.0.0 --port=<port number> --allow-root --NotebookApp.token= --notebook-dir=<storage location inside the docker container>`<br/>
