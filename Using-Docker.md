@@ -1,7 +1,7 @@
 This guide assumes you have followed roughly the steps outlined in the page on [Running Code on the GPU Server](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code). You should have a vague sense of what a docker image is, what a container is, and how to create a container from an image using the command in the Quick Start section. This page explains how to manage docker containers and images.
 
 ## Docker philosophy
-
+The idea with Docker is that we want our images to be kept up to date and our containers to be disposable. Keeping a container alive or connecting to an existing container might be important in many situations, including where we have just spent time installing a package, or where important stuff (e.g. a trained model) is in RAM. However it's not good practice to keep containers for long periods of time; you can save models to disk and update images with newly installed packages.
 
 ## Getting Information
 The most important basic commands with Docker are `docker image ls` and `docker container ls`. Each of these commands simply lists the stored local images or currently running containers respectively. In each case there will be a sequence of numbers on the leftmost column of the printout. This number is the image/container ID, and will be used if we want to interact with them for any reason.
@@ -19,5 +19,13 @@ Some useful commands:
 - `docker exec -it <CONTAINER ID> bash` - Connects your terminal to a **running** container
 - `docker rm <CONTAINER ID>` - Deletes a **stopped** container
 
-## Housekeeping Tip
+### Housekeeping Tip
 Try not to let a huge backlog of stopped containers build up. If you stop a container and don't anticipate using it again, best to `rm` it.
+
+## Images
+You can create images through a dockerfile, by pulling them from the internet, and by using `docker commit`.
+### Dockerfiles
+I don't understand this; maybe talk to Alan or google it if you definitely want to do this
+### `docker pull`
+This is the process described in the [guide for running code](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code). Simply find some docker image you want to use, e.g. on Docker Hub, and use `docker pull <image>`. 
+### `docker commit`
