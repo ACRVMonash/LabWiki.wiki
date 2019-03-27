@@ -39,7 +39,7 @@ inside the GPU rack.
 
 5) Find the number associated with your user account in `/etc/passwd` on the GPU rack. This is to link to the docker image, so that any processes you run show u as belonging to you. The easiest way to get this number is to run the following command from your home directory on the GPU rack: `grep -i '^<YOUR USERNAME>' ../../etc/passwd`. This should print any lines in the `passwd` file that begin with your username. E.g. for me this is <br/> `grep -i '^gus' ../../etc/passwd`<br/>Running this command prints out the following:<br/>`gus:x:1016:1018:,,,:/home/gus:/bin/bash`<br/>The first number following your username (1016 in my case) is the number you want. From now on we'll call this your \<USER NUMBER\>.
 
-6) (Optional) Create a setup bash shell script that you'll run inside your container. This is a good way to install things that aren't included in the image, or to run other commands automatically. You'll need to create it inside the storage folder on the GPU rack that you intend to point the docker container to. 
+6) (Optional) Create a setup bash shell script that you'll run inside your container. This is a good way to temporarily install things that aren't included in the image, or to run other commands automatically. You'll need to create it inside the storage folder on the GPU rack that you intend to point the docker container to. 
 
 ### Steps
 
