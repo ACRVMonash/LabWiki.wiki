@@ -53,9 +53,9 @@ E.g.:<br/>
 To be clear here, the line `home/gus:/home/gus` maps the folder `/home/gus` on the server rack to a folder `/home/gus` that lives inside the docker container. Anything you put in this folder will be visible to both your profile on the rack as well as to the docker container.
 
 3) **Run Jupyter**<br/>
-`jupyter notebook --no-browser --ip=0.0.0.0 --port=<port number> --allow-root --NotebookApp.token= --notebook-dir=<storage location inside the docker container>`<br/>
+`jupyter notebook --no-browser --ip=0.0.0.0 --port=<port number> --allow-root --NotebookApp.token=<password> --notebook-dir=<storage location inside the docker container>`<br/>
 E.g.:<br/>
-`jupyter notebook --no-browser --ip=0.0.0.0 --port=8888 --allow-root --NotebookApp.token= --notebook-dir='/storage'`<br/>
+`jupyter notebook --no-browser --ip=0.0.0.0 --port=8888 --allow-root --NotebookApp.token=i_love_vin_diesel --notebook-dir='/storage'`<br/>
 Note: You can also just put this line inside of your setup script to make things even faster
 
 4) Start a browser and go to `http://twd-gx1.eng.monash.edu:<port number>/`. You can even do this from home, but you'll need to be connected to the Monash VPN.
