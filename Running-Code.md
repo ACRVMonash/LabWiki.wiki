@@ -66,5 +66,8 @@ Should you get an error message to the tune of `docker: Error response from daem
 ## Opening an existing container
 Maybe you left your PC suspended overnight and now your SSH connection has dropped out. But when you look at the currently running containers, you see your instance from yesterday up and running. Just SSH back into the server rack and from there type `docker exec -it "id of running container" bash` to reconnect.
 
+## Updating your image
+Recall that the philosophy of docker emphasises treating containers as disposable. If you want to "permanently" install packages and software, the best thing to do is update your image or create a new image, from which to create containers in the future. The steps for doing so can be found [here](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker).
+
 ### This Seems Complicated!
 Maybe so. You can simplify these steps using bash aliases and including the command to run jupyter in your setup script.
