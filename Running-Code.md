@@ -11,7 +11,7 @@ Importantly though, you'll generally want to run your code in a way that doesn't
 Docker is a system that allows you to have separate virtual-machine-like environments running on a computer at the same time. The point is for you to be able to run whatever OS, python version and/or packages you like without interfering with anyone else on the same computer. 
 
 #### High Level Explanation
-At a high level, there are "images" which specify an OS version and packages. From a chosen image you'll create a "container" which is an actual running environment which you can enter into, install stuff, run code, and destroy.
+At a high level, there are "images" which specify an OS version and packages. From a chosen image you'll create a "container" which is an actual running environment which you can enter into, install stuff, run code, and destroy. In general, you want to keep containers reasonably disposable; if you intend to install something that you'll use over and over, save it back into the image.
 
 #### How Do I Get Images
 You can make them yourself (with a dockerfile), or you can download premade ones.
