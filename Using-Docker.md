@@ -1,4 +1,7 @@
-This guide assumes you have followed roughly the steps outlined in the page on [Running Code on the GPU Server](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code). You should have a vague sense of what a docker image is, what a container is, and how to create a container from an image using the command in the Quick Start section. This page explains how to manage docker containers, and some useful commands.
+This guide assumes you have followed roughly the steps outlined in the page on [Running Code on the GPU Server](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code). You should have a vague sense of what a docker image is, what a container is, and how to create a container from an image using the command in the Quick Start section. This page explains how to manage docker containers and images.
+
+## Docker philosophy
+
 
 ## Getting Information
 The most important basic commands with Docker are `docker image ls` and `docker container ls`. Each of these commands simply lists the stored local images or currently running containers respectively. In each case there will be a sequence of numbers on the leftmost column of the printout. This number is the image/container ID, and will be used if we want to interact with them for any reason.
