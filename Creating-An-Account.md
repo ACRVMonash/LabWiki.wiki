@@ -1,14 +1,19 @@
-To use the GPU racks, you'll need an account on the machine that you can connect to. You'll need to get someone who already has an account **with root access** to help you here.
+To use the GPU racks, you'll need an account on the machine that you can connect to. You'll need to get someone who already has an account **with root access**, which will be the current server admins. Please contact one of the server admins to set up an account for you.
+
+The current server admins are:
+- Yan Zuo (**Primary**) (Desk B5, Lab G15)
+- Luis Guerra Fernandez (**Secondary**) (Desk B6, Lab G15)
+- Gil Avraham (**Secondary**) (Desk B7, Lab G15)
 
 **Steps**
 
-Get whoever is helping you get set up to do the following:
+The server admin should set up a new account by doing the following:
 1) SSH in to an existing account: `ssh <THEIR USERNAME>@130.194.248.70`
 2) Use the bash terminal to create a new user: `adduser <NAME OF NEW ACCOUNT>`. You'll also need to set a password here, but this can be changed later.
-3) Add the user to the sudo group: `usermod -aG sudo <NAME OF NEW ACCOUNT>`
-A more detailed set of steps can be found [here](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-ubuntu-quickstart).
+3) Add the user to the docker group: `usermod -aG docker <NAME OF NEW ACCOUNT>`. This will add the account to the docker group and allow the usage of dockers.
 
 You can test if your account works by trying to connect yourself:
-`ssh <NAME OF NEW ACCOUNT>@130.194.248.70` and entering the password you specified.
+- For GX1: `ssh <NAME OF NEW ACCOUNT>@130.194.248.70` and entering the password you specified.
+- For GX2 `ssh <NAME OF NEW ACCOUNT>@130.194.248.78` and entering the password you specified.
 
 Note, if the username on your local machine is the same as your username on the server, you don't need to worry about the `<USERNAME>@<IP>` since it will pass your local username by default.
