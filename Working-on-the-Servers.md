@@ -17,7 +17,7 @@ At a high level, there are "images" which specify an OS version (e.g. Ubuntu 16.
 You can make them yourself (with a dockerfile), or you can download premade ones. 
 
 ##### Building images
-To build an image, you first need a dockerfile. A dockerfile specifies the OS version, CUDA version and installed packages in the docker image. You can find an example of a basic Dockerfile [here](![](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/Dockerfile.base)
+To build an image, you first need a dockerfile. A dockerfile specifies the OS version, CUDA version and installed packages in the docker image. You can find an example of a basic Dockerfile [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/Dockerfile.base)
 
 
 #### How Do I Make A Container
