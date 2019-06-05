@@ -26,7 +26,7 @@ Welcome to the LabWiki wiki!
 
 [Using Docker](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker)
 
-GPU Rack Fan Control
+[Server Fan Control](https://github.com/ACRVMonash/LabWiki/wiki/Server-Fan-Control)
 
 # Software Resources
 ### IDEs
