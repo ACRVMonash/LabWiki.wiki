@@ -13,18 +13,23 @@ Docker is a system that allows you to have separate virtual-machine-like environ
 #### High Level Explanation
 At a high level, there are "images" which specify an OS version (e.g. Ubuntu 16.04), a CUDA version (e.g CUDA 9.0) and installed packages. From a chosen image you'll create a "container" which is an actual running environment which you can enter into, install stuff, run code, and destroy. In general, you want to keep containers reasonably disposable; if you intend to install something that you'll use over and over, save it back into the image.
 
-#### How Do I Get Images
-You can make them yourself (with a dockerfile), or you can download premade ones. 
+#### How do I use Docker images?
+You can build your own custom docker image (with a Dockerfile), or you can use existing Docker images in the local image repository. 
+
+##### Using an existing image
+To use an existing image, initialise a Docker container and specify the image that you want from the list of Docker images in the repository. You can bring up a list of the existing images using the `docker ps` command:
+
+![](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/docker_images.png)
 
 ##### Building images
-To build an image, you first need a dockerfile. A dockerfile specifies the OS version, CUDA version and installed packages in the docker image. You can find an example of a basic Dockerfile [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/Dockerfile.base). 
+To build an image, you first need a Dockerfile. A Dockerfile specifies the OS version, CUDA version and installed packages in the docker image. You can find an example of a basic Dockerfile [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/Dockerfile.base). 
 
 You can customise the Dockerfile to include installations of whatever you need. 
 
 - The `FROM` command retrieves the base image to start from (*e.g.* `FROM nvidia/cuda:9.1-cudnn7-devel-ubuntu16.04`)
 - The `RUN` command allows you to run lines as you would in bash (*e.g.* `RUN pip install --upgrade pip`)
 
-For example, to install PyTorch for Python3 to a docker image, simply add the following lines to the Dockerfile:
+For example, to install PyTorch for Python3 to a docker image, add the following lines to the Dockerfile:
 `RUN pip3 install torch torchvision`
 
 #### How Do I Make A Container
