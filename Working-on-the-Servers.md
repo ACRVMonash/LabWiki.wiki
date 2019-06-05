@@ -17,8 +17,15 @@ At a high level, there are "images" which specify an OS version (e.g. Ubuntu 16.
 You can make them yourself (with a dockerfile), or you can download premade ones. 
 
 ##### Building images
-To build an image, you first need a dockerfile. A dockerfile specifies the OS version, CUDA version and installed packages in the docker image. You can find an example of a basic Dockerfile [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/Dockerfile.base)
+To build an image, you first need a dockerfile. A dockerfile specifies the OS version, CUDA version and installed packages in the docker image. You can find an example of a basic Dockerfile [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/Dockerfile.base). 
 
+You can customise the Dockerfile to include installations of whatever you need. 
+
+- The `FROM` command retrieves the base image to start from (*e.g.* `FROM nvidia/cuda:9.1-cudnn7-devel-ubuntu16.04`)
+- The `RUN` command allows you to run lines as you would in bash (*e.g.* `RUN pip install --upgrade pip`)
+
+For example, to install PyTorch for Python3 to a docker image, simply add the following lines to the Dockerfile:
+`RUN pip3 install torch torchvision`
 
 #### How Do I Make A Container
 Just run a command based on 'docker run' and pass it some arguments. We'll go through this in more detail in the section that actually tells you what code to run.
