@@ -76,7 +76,9 @@ E.g.:<br/>
 `jupyter notebook --no-browser --ip=0.0.0.0 --port=8888 --allow-root --NotebookApp.token=i_love_vin_diesel --notebook-dir='/storage'`<br/>
 Note: You can also just put this line inside of your setup script to make things even faster
 
-4) Start a browser and go to `http://twd-gx1.eng.monash.edu:<port number>/`. You can even do this from home, but you'll need to be connected to the Monash VPN.
+4) Start a browser and go to `http://twd-gx1.eng.monash.edu:<port number>/`. You can even do this from home, but you'll need to be connected to the Monash VPN. 
+
+As an aside, if you are running docker containers that are *not* on the server racks here, you can always port forward from the sever to the local machine by typing `ssh -L <port number>:0.0.0.0:<port number> <ip address>` (so for example `ssh -L 8888:0.0.0.0:8888 130.194.248.70`) into a new terminal. Then you can type `http://localhost:<port number>` into your browser for the same result as the above instructions.
 
 ## Killing a container
 Should you get an error message to the tune of `docker: Error response from daemon: driver failed programming external connectivity on endpoint (some_crazy_jumble_of_random_letters): Bind for 0.0.0.0:XXXX failed: port is already allocated.`, then there is already an instance using the port that you would like to be forwarding to your local host. In this case, you should check who or what is using the port by typing `docker container ls`. If the docker on that port belongs to someone else, you must fall on your knees to them and beg them to get rid of the instance so that you can have it. Maybe offer them your kidney. Probably though, you'll see that the utter rotter hogging your port is actually just a past instance of you, in which case you can stop the container by typing `docker stop <CONTAINER ID>`. If you don't think you'll need to use the container again use `docker rm <CONTAINER ID>
