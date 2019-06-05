@@ -1,6 +1,6 @@
 ## Basics
 
-Once you've connected to the remote server using SSH, you can start running code. You have a a few options here. You can;
+Once you've connected to the remote server using SSH, you can start running code. You have a few options here. You can:
 - Write code on your local machine and run these scripts on the GPU rack
 - Write code on the rack
 
@@ -11,10 +11,12 @@ Importantly though, you'll generally want to run your code in a way that doesn't
 Docker is a system that allows you to have separate virtual-machine-like environments running on a computer at the same time. The point is for you to be able to run whatever OS, python version and/or packages you like without interfering with anyone else on the same computer. 
 
 #### High Level Explanation
-At a high level, there are "images" which specify an OS version and packages. From a chosen image you'll create a "container" which is an actual running environment which you can enter into, install stuff, run code, and destroy. In general, you want to keep containers reasonably disposable; if you intend to install something that you'll use over and over, save it back into the image.
+At a high level, there are "images" which specify an OS version (e.g. Ubuntu 16.04), a CUDA version (e.g CUDA 9.0) and installed packages. From a chosen image you'll create a "container" which is an actual running environment which you can enter into, install stuff, run code, and destroy. In general, you want to keep containers reasonably disposable; if you intend to install something that you'll use over and over, save it back into the image.
 
 #### How Do I Get Images
-You can make them yourself (with a dockerfile), or you can download premade ones.
+You can make them yourself (with a dockerfile), or you can download premade ones. 
+
+##### Building images
 
 #### How Do I Make A Container
 Just run a command based on 'docker run' and pass it some arguments. We'll go through this in more detail in the section that actually tells you what code to run.
@@ -46,7 +48,9 @@ inside the GPU rack.
 1) **SSH into the GPU rack**
 
 2) **Run the following command (inside the rack):**<br/>
-`nvidia-docker run --shm-size=128g  -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USER NUMBER>:<USER NUMBER> -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=-1 -it -p <PORT NUMBER>:<PORT NUMBER> --ipc=host <docker image, e.g. ufoym/deepo:all-py36-jupyter> [Optional] bash <your bash shell script>`<br/><br/>
+`nvidia-docker run --rm --shm-size=1g  -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USER NUMBER>:<USER NUMBER> -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=-1 -it -p <PORT NUMBER>:<PORT NUMBER> --ipc=host <docker image>
+
+, e.g. ufoym/deepo:all-py36-jupyter> [Optional] bash <your bash shell script>`<br/><br/>
 **Note**:You can get an example `setup.sh` file [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Scripts/setup.sh))<br/><br/>
 E.g.:<br/>
 `nvidia-docker run --shm-size=128g  -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user 1016:1016 -v home/gus:/home/gus --ulimit memlock=-1 -it -p 8888:8888 --ipc=host ufoym/deepo:all-py36-jupyter bash ./storage/setup.sh`<br/><br/>
