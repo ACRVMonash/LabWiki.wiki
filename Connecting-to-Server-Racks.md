@@ -6,9 +6,9 @@ For GX2: `ssh <YOUR USERNAME>@130.194.248.78`<br/>
 
 Typing out `ssh -X -C <YOUR USERNAME>@130.194.248.70`, you'll get a slight performance increase (-C enables compression) and be able to use graphics such as nautilus (-X enables graphics usage).
 
-%For added convenience, you can add the following alias to your .bashrc file:<br/>
-%`alias cr1="sshpass -p <YOUR PASSWORD> ssh -C -X <YOUR USERNAME>@130.194.248.70"`<br/>
-%_after_ installing sshpass (`sudo apt-get install sshpass`). Then you will be able to connect to the server %rack by simply typing `cr1` into the terminal.
+<!---For added convenience, you can add the following alias to your .bashrc file:<br/>
+`alias cr1="sshpass -p <YOUR PASSWORD> ssh -C -X <YOUR USERNAME>@130.194.248.70"`<br/>
+_after_ installing sshpass (`sudo apt-get install sshpass`). Then you will be able to connect to the server rack by simply typing `cr1` into the terminal.--->
 
 ## Through Nautilus
 You can also connect to the ssh server directly through nautilus (the default 'Files' program on Ubuntu). 
