@@ -23,4 +23,4 @@ If you see that there are no GPUs available, you'll just have to wait or go ask 
 
 ## If you use docker
 1) Make sure to run processes from your account so that we know who is using what resources. See [here](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code) for specific instructions. To summarise, this means to add the following to your docker string when initialising a docker container `-v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user xxxx:xxxx`
-2) Clean up after yourself. If you are never going to use some docker container or image again, destroy it.
+2) Clean up after yourself. If you are never going to use some docker container or image again, destroy it. Adding the flag `--rm` to the docker string when initialising a docker container will ensure that a clean exit of a running docker container also removes the stopped container.
