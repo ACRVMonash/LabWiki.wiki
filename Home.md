@@ -20,7 +20,7 @@ Welcome to the LabWiki wiki!
 
 [Accessing Your Account](https://github.com/ACRVMonash/LabWiki/wiki/Connecting-to-Server-Racks)
  
-[Running Code on the Server Rack](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code)
+[Running Code on the Server Rack](https://github.com/ACRVMonash/LabWiki/wiki/Working-on-the-Servers)
 
 [Using Jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)
 
