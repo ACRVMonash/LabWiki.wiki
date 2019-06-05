@@ -5,7 +5,7 @@ The current server admins are:
 - Luis Guerra Fernandez (**Secondary**) (Desk B6, Lab G15)
 - Gil Avraham (**Secondary**) (Desk B7, Lab G15)
 
-Each user that is not a server admin will **not** be given root access which is used to force everyone into a consistent way of working (i.e. through docker or a virtual environment).
+Each user that is not a server admin will **not** be given root access; this is to ensure that everyone works with the servers in a consistent way (i.e. through docker or a virtual environment).
 
 **Steps**
 
