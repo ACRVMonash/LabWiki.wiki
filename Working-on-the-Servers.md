@@ -17,7 +17,7 @@ At a high level, there are "images" which specify an OS version (e.g. Ubuntu 16.
 You can build your own custom docker image (with a Dockerfile), or you can use existing Docker images in the local image repository. 
 
 ##### Using an existing image
-To use an existing image, initialise a Docker container and specify the image that you want from the list of Docker images in the repository. You can bring up a list of the existing images using the `docker ps` command:
+To use an existing image, initialise a Docker container and specify the image that you want from the list of Docker images in the repository. You can bring up a list of the existing images using the `docker images` command:
 
 ![](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/docker_images.png)
 
