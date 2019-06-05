@@ -22,5 +22,5 @@ The argument passed to '-n' is the refresh rate in seconds. Try not to use anyth
 If you see that there are no GPUs available, you'll just have to wait or go ask someone nicely how long they still need.
 
 ## If you use docker
-1) Make run process from your account so that we know who is using what resources. See [here](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code) for specific instructions
+1) Make sure to run processes from your account so that we know who is using what resources. See [here](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code) for specific instructions. To summarise, this means to add the following to your docker string when initialising a docker container `-v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user xxxx:xxxx`
 2) Clean up after yourself. If you are never going to use some docker container or image again, destroy it.
