@@ -14,7 +14,7 @@ Docker is a system that allows you to have separate virtual-machine-like environ
 At a high level, there are "images" which specify an OS version (e.g. Ubuntu 16.04), a CUDA version (e.g CUDA 9.0) and installed packages. From a chosen image you'll create a "container" which is an actual running environment which you can enter into, install stuff, run code, and destroy. In general, you want to keep containers reasonably disposable; if you intend to install something that you'll use over and over, save it back into the image.
 
 #### How do I use Docker images?
-You can build your own custom docker image (with a Dockerfile), or you can use existing Docker images in the local image repository. 
+You can build your own custom docker image (with a Dockerfile), or you can use existing Docker images in the local image repository. For a more in-depth tutorial on using Docker to run code on the servers, please refer [here](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker).
 
 ##### Using an existing image
 To use an existing image, initialise a Docker container and specify the image that you want from the list of Docker images in the repository. You can bring up a list of the existing images using the `docker images` command:
