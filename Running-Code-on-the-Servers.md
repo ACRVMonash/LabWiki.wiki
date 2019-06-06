@@ -25,6 +25,9 @@ The basic command for initialising a Docker container from the list of Docker im
 - `-it` creates a Docker container that acts as an interactive process (like a shell) so that you can interact with it like a standard terminal
 - `-v <src>:<dst>` performs virtual mapping from a <src> location on the server to a <dst> location within the Docker container. Some useful mappings to perform would be your `home` or `storage` folders (*i.e.* `-v /storage/xxx:/storage/xxx` `-v /home/xxx:/home/xxx`, where `xxx` is your username) 
 
+Here is a typical Docker initialisation string you might want to use:
+`docker run --runtime=nvidia -it --rm --shm-size=1g -v /storage/xxx:/storage/xxx -v /home/xxx:/home/xxx -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user yyyy:yyyy --ulimit memlock=-1`, where `xxx` is your username on the server and `yyyy` is your userid. You can find your userid by using the command `echo $UID`.
+
 ##### Building images
 To build an image, you first need a Dockerfile. A Dockerfile specifies the OS version, CUDA version and installed packages in the docker image. You can find an example of a basic Dockerfile [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/Dockerfile.base). 
 
