@@ -31,8 +31,8 @@ This is the process described in the [guide for running code](https://github.com
 ### Creating images from containers (`docker commit`)
 This is my favorite way to create images. Say you have a running container with some new packages installed. You can create an image from this container by using `docker commit <container ID> <image name>`. If you look at the images (`docker image ls`) you should see your new image with some tag (e.g. 'latest'). You can create a new container by using the same command as outlined in the code running guide:
 
-`nvidia-docker run --shm-size=128g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USER NUMBER>:<USER NUMBER> -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=-1 -it -p <PORT NUMBER>:<PORT NUMBER> --ipc=host <your docker image>`
+`nvidia-docker run --shm-size=1g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USER NUMBER>:<USER NUMBER> -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=-1 -it -p <PORT NUMBER>:<PORT NUMBER> --ipc=host <your docker image>`
 
-E.g. 
+*e.g.*
 
-`nvidia-docker run --shm-size=128g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user 1016:1016 -v home/gus:/home/gus --ulimit memlock=-1 -it -p 8888:8888 --ipc=host gusml:latest bash ./storage/setup.sh`
+`nvidia-docker run --shm-size=1g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user 1016:1016 -v home/gus:/home/gus --ulimit memlock=-1 -it -p 8888:8888 --ipc=host gusml:latest bash ./storage/setup.sh`
