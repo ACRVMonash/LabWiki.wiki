@@ -23,7 +23,7 @@ To use an existing image, initialise a Docker container and specify the image th
 
 The basic command for initialising a Docker container from the list of Docker images is the following command: `nvidia-docker run <IMAGE_ID or REPOSITORY:TAG>`. There are optional useful arguments that can be added to this string:
 - `-it` creates a Docker container that acts as an interactive process (like a shell) so that you can interact with it like a standard terminal
-- `-v <src>:<dst>` performs virtual mapping from a <src> location on the server to a <dst> location within the Docker container. Some useful mappings to perform would be your `home` or `storage` folders (*i.e.* `-v /storage/xxx:/storage/xxx` `-v /home/xxx:/home/xxx`, where xxx is your username)
+- `-v <src>:<dst>` performs virtual mapping from a <src> location on the server to a <dst> location within the Docker container. Some useful mappings to perform would be your `home` or `storage` folders (*i.e.* `-v /storage/xxx:/storage/xxx` `-v /home/xxx:/home/xxx`, where `xxx` is your username) 
 
 ##### Building images
 To build an image, you first need a Dockerfile. A Dockerfile specifies the OS version, CUDA version and installed packages in the docker image. You can find an example of a basic Dockerfile [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/Dockerfile.base). 
@@ -40,7 +40,7 @@ For example, to install PyTorch for Python3 to a docker image, add the following
 Just run a command based on 'docker run' and pass it some arguments. We'll go through this in more detail in the section that actually tells you what code to run.
 
 ## Gus' Quick Start Guide
-In this section, we'll present a way you can connect to a docker environment in a way that will allow you to write and run code inside. In order to simplify the writing and running code part, we'll use a browser based IDE called '[jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)'.
+In this section, we'll present a way you can connect to a docker environment in a way that will allow you to write and run code inside. In order to simplify the writing and running code part, we'll use a browser-based IDE called '[jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)'.
 
 ![](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/running_code_1.png)
 
