@@ -31,20 +31,22 @@ Here is a typical Docker initialisation string you might want to use:
 ##### Building images
 To build an image, you first need a Dockerfile. A Dockerfile specifies the OS version, CUDA version and installed packages in the docker image. You can find an example of a basic Dockerfile [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/Dockerfile.base). 
 
+###### Creating a Dockerfile
 You can customise the Dockerfile to include installations of whatever you need. 
-
 - The `FROM` command retrieves the base image to start from (*e.g.* `FROM nvidia/cuda:9.1-cudnn7-devel-ubuntu16.04`)
 - The `RUN` command allows you to run lines as you would in bash (*e.g.* `RUN pip install --upgrade pip`)
 
 For example, to install PyTorch for Python3 to a docker image, add the following lines to the Dockerfile:
 `RUN pip3 install torch torchvision`.
+
+####### Building a Docker image
 Once you are done with your Dockerfile, you need to build a Docker image from it to add to the image repository. To do this, run the following command: `docker build --file <dockerfile> --tag <repository:tag> <path>`
 
-`<dockerfile>` should be the Dockerfile you wish to build an image from, `<repository:tag>` should be the respective repository and tag you want to give to the image.
+`<dockerfile>` should be the Dockerfile you wish to build an image from, `<repository:tag>` should be the respective repository and tag you want to give to the image. This should add your Docker image to the image repository.
 
+####### Removing dangling Docker images
+Sometimes a Docker image is not successfully built. In this case, using `docker images` will show images in the repository with the name and tag as `<none>`. In this case, you should delete these dangling images to ensure that the image repository on the server is clean using the following command: `docker rmi -f $(docker images -f "dangling=true" -q)`
 
-#### How Do I Make A Container
-Just run a command based on 'docker run' and pass it some arguments. We'll go through this in more detail in the section that actually tells you what code to run.
 
 ## Gus' Quick Start Guide
 In this section, we'll present a way you can connect to a docker environment in a way that will allow you to write and run code inside. In order to simplify the writing and running code part, we'll use a browser-based IDE called '[jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)'.
