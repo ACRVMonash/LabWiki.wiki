@@ -39,12 +39,12 @@ You can customise the Dockerfile to include installations of whatever you need.
 For example, to install PyTorch for Python3 to a docker image, add the following lines to the Dockerfile:
 `RUN pip3 install torch torchvision`.
 
-####### Building a Docker image
+###### Building a Docker image
 Once you are done with your Dockerfile, you need to build a Docker image from it to add to the image repository. To do this, run the following command: `docker build --file <dockerfile> --tag <repository:tag> <path>`
 
 `<dockerfile>` should be the Dockerfile you wish to build an image from, `<repository:tag>` should be the respective repository and tag you want to give to the image. This should add your Docker image to the image repository.
 
-####### Removing dangling Docker images
+###### Removing dangling Docker images
 Sometimes a Docker image is not successfully built. In this case, using `docker images` will show images in the repository with the name and tag as `<none>`. In this case, you should delete these dangling images to ensure that the image repository on the server is clean using the following command: `docker rmi -f $(docker images -f "dangling=true" -q)`
 
 
