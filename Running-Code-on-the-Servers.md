@@ -21,6 +21,9 @@ To use an existing image, initialise a Docker container and specify the image th
 
 ![](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/docker_images.png)
 
+You can initialise a container from the list of Docker images using the following command:
+`nvidia-docker run <IMAGE_ID or REPOSITORY:TAG>`
+
 ##### Building images
 To build an image, you first need a Dockerfile. A Dockerfile specifies the OS version, CUDA version and installed packages in the docker image. You can find an example of a basic Dockerfile [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/Dockerfile.base). 
 
