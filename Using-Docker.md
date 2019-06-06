@@ -20,7 +20,7 @@ Some useful commands:
 - `docker rm <CONTAINER ID>` - Deletes a **stopped** container
 
 ### Housekeeping Tip
-Try not to let a huge backlog of stopped containers build up. If you stop a container and don't anticipate using it again, best to `rm` it.
+Try not to let a huge backlog of stopped containers build up. If you stop a container and don't anticipate using it again, best to `rm` it. You can use `docker ps -a` to list all stopped containers that have not been removed. Alternatively, the command `docker container prune` conveniently allows you to remove all stopped containers. 
 
 ## Images
 You can create images through a dockerfile, by pulling them from the internet, and by using `docker commit`.
