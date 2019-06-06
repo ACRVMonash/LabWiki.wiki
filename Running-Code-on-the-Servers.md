@@ -37,7 +37,11 @@ You can customise the Dockerfile to include installations of whatever you need.
 - The `RUN` command allows you to run lines as you would in bash (*e.g.* `RUN pip install --upgrade pip`)
 
 For example, to install PyTorch for Python3 to a docker image, add the following lines to the Dockerfile:
-`RUN pip3 install torch torchvision`
+`RUN pip3 install torch torchvision`.
+Once you are done with your Dockerfile, you need to build a Docker image from it to add to the image repository. To do this, run the following command: `docker build --file <dockerfile> --tag <repository:tag> <path>`
+
+`<dockerfile>` should be the Dockerfile you wish to build an image from, `<repository:tag>` should be the respective repository and tag you want to give to the image.
+
 
 #### How Do I Make A Container
 Just run a command based on 'docker run' and pass it some arguments. We'll go through this in more detail in the section that actually tells you what code to run.
