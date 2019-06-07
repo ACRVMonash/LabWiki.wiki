@@ -22,9 +22,9 @@ Welcome to the LabWiki wiki!
  
 [Using Docker](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker)
 
-[Using Jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)
-
 [Running Code on the Servers](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code-on-the-Servers)
+
+[Using Jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)
 
 [Server Fan Control](https://github.com/ACRVMonash/LabWiki/wiki/Server-Fan-Control)
 
