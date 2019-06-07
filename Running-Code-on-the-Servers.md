@@ -4,49 +4,9 @@ Once you've connected to the remote server using SSH, you can start running code
 - Write code on your local machine and run these scripts on the GPU rack
 - Write code on the rack
 
-Importantly though, you'll generally want to run your code in a way that doesn't interfere with others using the same rack. For this reason, you're going to want to run your code inside a docker container (or something similar).
+Importantly though, you'll generally want to run your code in a way that doesn't interfere with others using the same rack. For this reason, you're going to want to run your code inside a docker container (or something similar). This guide assumes you have a vague sense of what a docker image is, what a container is, and how to create a container from an image. 
 
-## Docker Containers
-### What is Docker?
-Docker is a system that allows you to have separate virtual-machine-like environments running on a computer at the same time. The point is for you to be able to run whatever OS, python version and/or packages you like without interfering with anyone else on the same computer. 
-
-#### High Level Explanation
-At a high level, there are "images" which specify an OS version (e.g. Ubuntu 16.04), a CUDA version (e.g CUDA 9.0) and installed packages. From a chosen image you'll create a "container" which is an actual running environment which you can enter into, install stuff, run code, and destroy. In general, you want to keep containers reasonably disposable; if you intend to install something that you'll use over and over, save it back into the image.
-
-#### How do I use Docker images?
-You can build your own custom docker image (with a Dockerfile), or you can use existing Docker images in the local image repository. For a more in-depth tutorial on using Docker to run code on the servers, please refer [here](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker).
-
-##### Using an existing image
-To use an existing image, initialise a Docker container and specify the image that you want from the list of Docker images in the repository. You can bring up a list of the existing images using the `docker images` command:
-
-![](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/docker_images.png)
-
-The basic command for initialising a Docker container from the list of Docker images is the following command: `nvidia-docker run <IMAGE_ID or REPOSITORY:TAG>`. There are optional useful arguments that can be added to this string:
-- `-it` creates a Docker container that acts as an interactive process (like a shell) so that you can interact with it like a standard terminal
-- `-v <src>:<dst>` performs virtual mapping from a <src> location on the server to a <dst> location within the Docker container. Some useful mappings to perform would be your `home` or `storage` folders (*i.e.* `-v /storage/xxx:/storage/xxx` `-v /home/xxx:/home/xxx`, where `xxx` is your username) 
-
-Here is a typical Docker initialisation string you might want to use:
-`docker run --runtime=nvidia -it --rm --shm-size=1g -v /storage/xxx:/storage/xxx -v /home/xxx:/home/xxx -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user yyyy:yyyy --ulimit memlock=-1`, where `xxx` is your username on the server and `yyyy` is your userid. You can find your userid by using the command `echo $UID`.
-
-##### Building images
-To build an image, you first need a Dockerfile. A Dockerfile specifies the OS version, CUDA version and installed packages in the docker image. You can find an example of a basic Dockerfile [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/Dockerfile.base). 
-
-###### Creating a Dockerfile
-You can customise the Dockerfile to include installations of whatever you need. 
-- The `FROM` command retrieves the base image to start from (*e.g.* `FROM nvidia/cuda:9.1-cudnn7-devel-ubuntu16.04`)
-- The `RUN` command allows you to run lines as you would in bash (*e.g.* `RUN pip install --upgrade pip`)
-
-For example, to install PyTorch for Python3 to a docker image, add the following lines to the Dockerfile:
-`RUN pip3 install torch torchvision`.
-
-###### Building a Docker image
-Once you are done with your Dockerfile, you need to build a Docker image from it to add to the image repository. To do this, run the following command: `docker build --file <dockerfile> --tag <repository:tag> <path>`
-
-`<dockerfile>` should be the Dockerfile you wish to build an image from, `<repository:tag>` should be the respective repository and tag you want to give to the image. This should add your Docker image to the image repository.
-
-###### Removing dangling Docker images
-Sometimes a Docker image is not successfully built. In this case, using `docker images` will show images in the repository with the name and tag as `<none>`. In this case, you should delete these dangling images to ensure that the image repository on the server is clean using the following command: `docker rmi -f $(docker images -f "dangling=true" -q)`
-
+For a more in-depth tutorial on using Docker to run code on the servers including how to manage Docker images and containers, please refer [here](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker).
 
 ## Gus' Quick Start Guide
 In this section, we'll present a way you can connect to a docker environment in a way that will allow you to write and run code inside. In order to simplify the writing and running code part, we'll use a browser-based IDE called '[jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)'.
