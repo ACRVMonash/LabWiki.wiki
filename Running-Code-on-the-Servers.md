@@ -4,9 +4,9 @@ Once you've connected to the remote server using SSH, you can start running code
 - Write code on your local machine and run these scripts on the GPU rack
 - Write code on the rack
 
-Importantly though, you'll generally want to run your code in a way that doesn't interfere with others using the same rack. For this reason, you're going to want to run your code inside a docker container (or something similar). This guide assumes you have a vague sense of what a docker image is, what a container is, and how to create a container from an image. 
+Importantly though, you'll generally want to run your code in a way that doesn't interfere with others using the same rack. For this reason, you're going to want to run your code inside a docker container (or something similar). 
 
-For a more in-depth tutorial on using Docker to run code on the servers including how to manage Docker images and containers, please refer [here](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker).
+This guide assumes you have a vague sense of what a docker image is, what a container is, and how to create a container from an image. For a more in-depth tutorial on using Docker to run code on the servers including how to manage Docker images and containers, please refer [here](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker).
 
 ## Gus' Quick Start Guide
 In this section, we'll present a way you can connect to a docker environment in a way that will allow you to write and run code inside. In order to simplify the writing and running code part, we'll use a browser-based IDE called '[jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)'.
