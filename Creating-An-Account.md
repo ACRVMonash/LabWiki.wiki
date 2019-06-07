@@ -5,12 +5,12 @@ The current server admins are:
 - Luis Guerra Fernandez (**Secondary**) (Desk B6, Lab G15)
 - Gil Avraham (**Secondary**) (Desk B7, Lab G15)
 
-Each user that is not a server admin will **not** be given root access; this is to ensure that everyone works with the servers in a consistent way (i.e. through docker or a virtual environment).
+Each user that is not a server admin will **not** be given root access; this is to ensure that everyone works with the servers in a consistent way (*i.e.* through docker or a virtual environment).
 
-**Steps**
+**Steps for the Server Admin**
 
 The server admin should set up a new account by doing the following:
-1) SSH in to an existing account: `ssh <THEIR USERNAME>@130.194.248.70`
+1) SSH in to an existing account: `ssh <ADMIN USERNAME>@130.194.248.70`
 2) Use the bash terminal to create a new user: `adduser <NAME OF NEW ACCOUNT>`. You'll also need to set a password here, but this can be changed later.
 3) Add the user to the docker group: `usermod -aG docker <NAME OF NEW ACCOUNT>`. This will add the account to the docker group and allow the usage of dockers.
 
