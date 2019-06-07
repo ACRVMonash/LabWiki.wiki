@@ -59,3 +59,11 @@ Once you are done with your Dockerfile, you need to build a Docker image from it
 ###### Removing dangling Docker images
 Sometimes a Docker image is not successfully built. In this case, using `docker images` will show images in the repository with the name and tag as `<none>`. In this case, you should delete these dangling images to ensure that the image repository on the server is clean using the following command: `docker rmi -f $(docker images -f "dangling=true" -q)`
 
+## Killing a container
+Should you get an error message to the tune of `docker: Error response from daemon: driver failed programming external connectivity on endpoint (some_crazy_jumble_of_random_letters): Bind for 0.0.0.0:XXXX failed: port is already allocated.`, then there is already an instance using the port that you would like to be forwarding to your local host. In this case, you should check who or what is using the port by typing `docker container ls`. If the docker on that port belongs to someone else, you must fall on your knees to them and beg them to get rid of the instance so that you can have it. Maybe offer them your kidney. Probably though, you'll see that the utter rotter hogging your port is actually just a past instance of you, in which case you can stop the container by typing `docker stop <CONTAINER ID>`. If you don't think you'll need to use the container again use `docker rm <CONTAINER ID>
+
+## Opening an existing container
+Maybe you left your PC suspended overnight and now your SSH connection has dropped out. But when you look at the currently running containers, you see your instance from yesterday up and running. Just SSH back into the server rack and from there type `docker exec -it "id of running container" bash` to reconnect.
+
+## Updating your image
+Recall that the philosophy of docker emphasises treating containers as disposable. If you want to "permanently" install packages and software, the best thing to do is update your image or create a new image, from which to create containers in the future. The steps for doing so can be found [here](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker).
