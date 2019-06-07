@@ -20,11 +20,11 @@ Welcome to the LabWiki wiki!
 
 [Accessing Your Account](https://github.com/ACRVMonash/LabWiki/wiki/Connecting-to-Server-Racks)
  
-[Running Code on the Servers](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code-on-the-Servers)
+[Using Docker](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker)
 
 [Using Jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)
 
-[Using Docker](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker)
+[Running Code on the Servers](https://github.com/ACRVMonash/LabWiki/wiki/Running-Code-on-the-Servers)
 
 [Server Fan Control](https://github.com/ACRVMonash/LabWiki/wiki/Server-Fan-Control)
 
