@@ -57,9 +57,13 @@ Once you are done with your Dockerfile, you need to build a Docker image from it
 `<dockerfile>` should be the Dockerfile you wish to build an image from, `<repository:tag>` should be the respective repository and tag you want to give to the image. This should add your Docker image to the image repository.
 
 ### Removing Docker Images
+Sometimes you might create an image that you wish to remove from the local image repository. You can do this using the following command: `docker rmi <CONTAINER ID>`
 
 #### Removing dangling Docker images
 Sometimes a Docker image is not successfully built. In this case, using `docker images` will show images in the repository with the name and tag as `<none>`. In this case, you should delete these dangling images to ensure that the image repository on the server is clean using the following command: `docker rmi -f $(docker images -f "dangling=true" -q)`
+
+### Committing an image
+Each Docker container is an instance of the Docker image it is initialised from. As such, any changes you make to a Docker container will **not** be saved to its corresponding Docker image and will be discarded when the Docker container is destroyed. If you wish to commit any changes you within a Docker container, you need to commit these changes to a Docker image using the `commit` command.
 
 ## Killing a container
 Should you get an error message to the tune of `docker: Error response from daemon: driver failed programming external connectivity on endpoint (some_crazy_jumble_of_random_letters): Bind for 0.0.0.0:XXXX failed: port is already allocated.`, then there is already an instance using the port that you would like to be forwarding to your local host. In this case, you should check who or what is using the port by typing `docker container ls`. If the docker on that port belongs to someone else, you must fall on your knees to them and beg them to get rid of the instance so that you can have it. Maybe offer them your kidney. Probably though, you'll see that the utter rotter hogging your port is actually just a past instance of you, in which case you can stop the container by typing `docker stop <CONTAINER ID>`. If you don't think you'll need to use the container again use `docker rm <CONTAINER ID>
