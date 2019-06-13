@@ -38,7 +38,7 @@ The basic command for initialising a Docker container from the list of Docker im
 - `-v <src>:<dst>` performs virtual mapping from a <src> location on the server to a <dst> location within the Docker container. Some useful mappings to perform would be your `home` or `storage` folders (*i.e.* `-v /storage/<USERNAME>:/storage/<USERNAME>` `-v /home/<USERNAME>:/home/<USERNAME>`) 
 
 Here is a typical Docker initialisation string you might want to use:
-`docker run --runtime=nvidia -it --rm --shm-size=1g -v /storage/<USERNAME>:/storage/<USERNAME> -v /home/<USERNAME>:/home/<USERNAME> -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USERID>:<USERID> --ulimit memlock=-1`. You can query your `<USERID>` by using the command `echo $UID`.
+`docker run --runtime=nvidia -it --rm --shm-size=1g -v /storage/<USERNAME>:/storage/<USERNAME> -v /home/<USERNAME>:/home/<USERNAME> -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USERID>:<USERID> --ulimit memlock=-1 --name <NAME FOR CONTAINER> <IMAGE ID OR NAME>`. You can query your `<USERID>` by using the command `echo $UID`.
 
 ### Building Docker Images
 To build an image, you first need a Dockerfile. A Dockerfile specifies the OS version, CUDA version and installed packages in the docker image. You can find an example of a basic Dockerfile [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Images/Dockerfile.base). 
