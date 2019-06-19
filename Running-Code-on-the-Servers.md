@@ -38,8 +38,8 @@ inside the GPU rack.
 `nvidia-docker run --rm --shm-size=2g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USER NUMBER>:<USER NUMBER> --name <CONTAINER NAME (anything you like)> -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=-1 -it -p <PORT NUMBER>:<PORT NUMBER> --rm --ipc=host <docker image>`<br/><br/>
 E.g, here's essentially what I run: <br/>
 `port=8891`<br/>
-`nvidia-docker run --shm-size=2g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user 1016:1016 -v /home/gus:/home/gus --name gus --ulimit memlock=-1 -it -p $port:$port --rm --ipc=host ufoym/deepo:all-py36-jupyter`
-To be clear here, the line `home/gus:/home/gus` maps the folder `/home/gus` on the server rack to a folder `/home/gus` that lives inside the docker container. Anything you put in this folder will be visible to both your profile on the rack as well as to the docker container. You can follow this command by other commands you would like to run automatically, e.g. you could run a shell script that starts jupyter.
+`nvidia-docker run --shm-size=2g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user 1016:1016 -v /home/gus:/home/gus --name gus --ulimit memlock=-1 -it -p $port:$port --rm --ipc=host ufoym/deepo:all-py36-jupyter`<br/>
+To be clear here, the line `home/gus:/home/gus` maps the folder `/home/gus` on the server rack to a folder `/home/gus` that lives inside the docker container. Anything you put in this folder will be visible to both your profile on the rack as well as to the docker container. <br/>*Note*: You can follow the `nvidia-docker` command by other normal shell commands you would like to run automatically. E.g. you could automatically run a shell script that starts jupyter (automates the steps below).
 
 3) **Run Jupyter**<br/>
 `jupyter notebook --no-browser --ip=0.0.0.0 --port=<port number> --allow-root --NotebookApp.token=<password> --notebook-dir=<storage location inside the docker container>`<br/>
