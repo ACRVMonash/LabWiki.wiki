@@ -35,13 +35,11 @@ inside the GPU rack.
 1) **SSH into the GPU rack**
 
 2) **Run the following command (inside the rack):**<br/>
-`nvidia-docker run --rm --shm-size=1g  -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USER NUMBER>:<USER NUMBER> -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=-1 -it -p <PORT NUMBER>:<PORT NUMBER> --ipc=host <docker image>
-
-, e.g. ufoym/deepo:all-py36-jupyter> [Optional] bash <your bash shell script>`<br/><br/>
-**Note**:You can get an example `setup.sh` file [here](https://github.com/ACRVMonash/LabWiki/blob/master/Wiki%20Resources/Scripts/setup.sh))<br/><br/>
-E.g.:<br/>
-`nvidia-docker run --shm-size=128g  -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user 1016:1016 -v home/gus:/home/gus --ulimit memlock=-1 -it -p 8888:8888 --ipc=host ufoym/deepo:all-py36-jupyter bash ./storage/setup.sh`<br/><br/>
-To be clear here, the line `home/gus:/home/gus` maps the folder `/home/gus` on the server rack to a folder `/home/gus` that lives inside the docker container. Anything you put in this folder will be visible to both your profile on the rack as well as to the docker container.
+`nvidia-docker run --rm --shm-size=2g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user <USER NUMBER>:<USER NUMBER> --name <CONTAINER NAME (anything you like)> -v <storage location you want to use on rack>:<storage location inside the docker container> --ulimit memlock=-1 -it -p <PORT NUMBER>:<PORT NUMBER> --rm --ipc=host <docker image>`<br/><br/>
+E.g, here's essentially what I run: <br/>
+`port=8891`<br1/>
+`nvidia-docker run --shm-size=2g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group --user 1016:1016 -v /home/gus:/home/gus --name gus --ulimit memlock=-1 -it -p $port:$port --rm --ipc=host ufoym/deepo:all-py36-jupyter`
+To be clear here, the line `home/gus:/home/gus` maps the folder `/home/gus` on the server rack to a folder `/home/gus` that lives inside the docker container. Anything you put in this folder will be visible to both your profile on the rack as well as to the docker container. You can follow this command by other commands you would like to run automatically, e.g. you could run a shell script that starts jupyter.
 
 3) **Run Jupyter**<br/>
 `jupyter notebook --no-browser --ip=0.0.0.0 --port=<port number> --allow-root --NotebookApp.token=<password> --notebook-dir=<storage location inside the docker container>`<br/>
@@ -53,4 +51,4 @@ Note: You can also just put this line inside of your setup script to make things
 As an aside, if you are running docker containers that are *not* on the server racks here, you can always port forward from the sever to the local machine by typing `ssh -L <port number>:0.0.0.0:<port number> <ip address>` (so for example `ssh -L 8888:0.0.0.0:8888 130.194.248.70`) into a new terminal. Then you can type `http://localhost:<port number>` into your browser for the same result as the above instructions.
 
 <!---### This Seems Complicated!
-Maybe so. You can simplify these steps using bash aliases and including the command to run jupyter in your setup script.--->
+Maybe so. You can simplify these steps using bash aliases and including the command to run jupyter in your setup script.---> 
