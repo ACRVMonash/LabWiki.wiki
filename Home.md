@@ -27,7 +27,9 @@ Welcome to the LabWiki wiki!
 [Server Fan Control](https://github.com/ACRVMonash/LabWiki/wiki/Server-Fan-Control)
 
 # Doing Research
-### implementations
+### Deep Learning
+[First Steps In Deep Learning](https://github.com/ACRVMonash/LabWiki/wiki/First-Steps-In-Deep-Learning)
+### Implementations
 [Getting Started With PPO (On The GPU Racks)](https://github.com/ACRVMonash/LabWiki/wiki/Getting-Started-With-PPO-(On-The-GPU-Racks))
 
 # Software Resources
