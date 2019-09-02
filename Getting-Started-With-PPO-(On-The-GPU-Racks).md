@@ -16,4 +16,6 @@ nvidia-docker run --shm-size=2g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/gr
 ```
 Install 'Spinning Up' according to the instructions [here](https://spinningup.openai.com/en/latest/user/installation.html). This allows you to use the command line interface, and to import the code yourself.
 
-*NOTE*: Make sure you test the above installation. If it does not work, try run the install command again (`pip install -e .`). You might also get an error for running it inside docker, which for me was a problem with an error message of `The value of the MCA parameter "plm_rsh_agent" was set to a paththat could not be found` or something about `MPI` not being configured properly. I seemed to be able to fix this by installing ssh (`pip install ssh`) and OpenSSH (`apt-get install -y openssh-server openssh-client` - may require root within the container)
+*NOTE*: Make sure you test the above installation. If it does not work, try run the install command again (`pip install -e .`). You might also get an error for running it inside docker, which for me was a problem with an error message of `The value of the MCA parameter "plm_rsh_agent" was set to a paththat could not be found` or something about `MPI` not being configured properly. I seemed to be able to fix this by installing ssh (`pip install ssh`) and OpenSSH (`apt-get install -y openssh-server openssh-client` - may require root within the container: see the FAQ section at the bottom of [this page](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker)).
+
+TBC - Gus
