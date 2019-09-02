@@ -9,8 +9,6 @@ Welcome to the LabWiki wiki!
 
 [Bayesian Machine Learning](https://github.com/ACRVMonash/LabWiki/wiki/Bayesian-Machine-Learning-Tutorials)
 
-### Math Courses
-
 # Shared Lab Resources
 ### Server Rack
 
@@ -27,6 +25,9 @@ Welcome to the LabWiki wiki!
 [Using Jupyter](https://github.com/ACRVMonash/LabWiki/wiki/Using-Jupyter)
 
 [Server Fan Control](https://github.com/ACRVMonash/LabWiki/wiki/Server-Fan-Control)
+
+# Doing Research
+### [Getting Started With PPO (On The GPU Racks)](https://github.com/ACRVMonash/LabWiki/wiki/Getting-Started-With-PPO-(On-The-GPU-Racks))
 
 # Software Resources
 ### IDEs
