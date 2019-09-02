@@ -7,7 +7,7 @@ You'll need to learn a few things as you are getting started. It's probably wort
   - If not, check the learning resources section of this wiki. It has some good MOOCs and books that might help you get your head around the basics.
 
 - A decent practical understanding of how neural networks work. E.g. what are sensible values for hyper-parameters? What kind of structure is appropriate for my task?
- - Other than just practice, the fastai courses are really great for this
+  - Other than just practice, the fastai courses are really great for this
 
 - Ability to program, probably in python
   - I used Mark Lutz's "Learning Python" to get started, followed by playing the "game" check.io (https://checkio.org/) to practice actully coding. After a bit of that, you should be ready to try projects, which is a great way to learn.
