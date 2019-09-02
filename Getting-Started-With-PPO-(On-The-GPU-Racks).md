@@ -14,3 +14,6 @@ Once you have either pulled or found the image, go on and create a container:
 port=<SOME PORT NUMBER, e.g. 8888>
 nvidia-docker run --shm-size=2g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group -v /home/<YOUR USERNAME>:/home/<YOUR USERNAME> -v /storage/<YOUR USERNAME>:/storage/<YOUR USERNAME> --user <YOUR USER NUMBER>:<YOUR USER NUMBER> --name <YOUR NAME> --ulimit memlock=-1 -it -p $port:$port --rm --ipc=host ufoym/deepo:all-jupyter-py36-cu100
 ```
+Install 'Spinning Up' according to the instructions [here](https://spinningup.openai.com/en/latest/user/installation.html). This allows you to use the command line interface, and to import the code yourself.
+
+*NOTE*: Make sure you test the above installation. If it does not work, try run the install command again (`pip install -e .`). You might also get an error for running it inside docker, which for me was a problem with an error message of `The value of the MCA parameter "plm_rsh_agent" was set to a paththat could not be found` or something about `MPI` not being configured properly. I seemed to be able to fix this by installing ssh (`pip install ssh`) and OpenSSH (`apt-get install -y openssh-server openssh-client` - may require root within the container)
