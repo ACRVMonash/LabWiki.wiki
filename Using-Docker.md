@@ -82,3 +82,7 @@ Maybe you left your PC suspended overnight and now your SSH connection has dropp
 
 <!---## Updating your image
 Recall that the philosophy of docker emphasises treating containers as disposable. If you want to "permanently" install packages and software, the best thing to do is update your image or create a new image, from which to create containers in the future. The steps for doing so can be found [here](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker).--->
+
+# FAQ
+*I need to install something in my docker container that requires root access, but I have to create the container as myself (i.e. not a root). What do I do?*<br/>
+asdfasfd
