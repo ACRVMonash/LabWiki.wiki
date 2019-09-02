@@ -11,4 +11,6 @@ What follows is roughly my workflow. I like to start with a docker image with py
 
 Once you have either pulled or found the image, go on and create a container:
 ```
-
+port=<SOME PORT NUMBER, e.g. 8888>
+nvidia-docker run --shm-size=2g -v /etc/passwd:/etc/passwd -v /etc/group:/etc/group -v /home/<YOUR USERNAME>:/home/<YOUR USERNAME> -v /storage/<YOUR USERNAME>:/storage/<YOUR USERNAME> --user <YOUR USER NUMBER>:<YOUR USER NUMBER> --name <YOUR NAME> --ulimit memlock=-1 -it -p $port:$port --rm --ipc=host ufoym/deepo:all-jupyter-py36-cu100
+```
