@@ -29,7 +29,7 @@ Welcome to the LabWiki wiki!
 # Doing Research
 ### Deep Learning
 [First Steps In Deep Learning](https://github.com/ACRVMonash/LabWiki/wiki/First-Steps-In-Deep-Learning)
-### Implementations
+### Reinforcement Learning
 [Getting Started With PPO (On The GPU Racks)](https://github.com/ACRVMonash/LabWiki/wiki/Getting-Started-With-PPO-(On-The-GPU-Racks))
 
 # Software Resources
