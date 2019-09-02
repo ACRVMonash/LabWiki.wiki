@@ -6,4 +6,9 @@ As a brief preamble and introduction, the best practical RL resource I've found 
 # PPO
 As of this writing, PPO (Proximal Policy Optimisation) is a popular, reasonably effective algorithm used in Reinforcement Learning (RL). It's worth understanding, since it's used as the benchmark in a lot of contexts. You can read about it and the algorithms it's built on top of [here](https://spinningup.openai.com/en/latest/algorithms/ppo.html).
 
-# Working on the GPU racks
+# Working On The GPU Racks
+What follows is roughly my workflow. I like to start with a docker image with python 3.6 and most of the important deep learning libraries installed. To do this, I use an image pulled from [here](https://github.com/ufoym/deepo) - specifically the image with jupyter and python 3.6 (which seems to have better compatibility, as of this writing). The image may already be sitting on the server for you to use; you can check with `docker image ls`. 
+
+Once you have either pulled or found the image, go on and create a container:
+```
+
