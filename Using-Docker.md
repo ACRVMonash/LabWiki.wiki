@@ -84,5 +84,5 @@ Maybe you left your PC suspended overnight and now your SSH connection has dropp
 Recall that the philosophy of docker emphasises treating containers as disposable. If you want to "permanently" install packages and software, the best thing to do is update your image or create a new image, from which to create containers in the future. The steps for doing so can be found [here](https://github.com/ACRVMonash/LabWiki/wiki/Using-Docker).--->
 
 # FAQ
-*I need to install something in my docker container that requires root access, but I have to create the container as myself (i.e. not a root). What do I do?*<br/>
-asdfasfd
+**I need to install something in my docker container that requires root access, but I have to create the container as myself (i.e. not a root). What do I do?**<br/>
+(Note: there may be better solutions, if so please update this answer). One way of getting around this is to connect with an existing container as (container) root, just for the purpose of installing what you need to install. You can do this with `docker exec -it -n root <CONTINER ID> bash`. Then you can run whatever you like (no need to sudo; you can just `apt-get install X`. Once you're done, you can exit; since there is (or should still be) a non-root connection to the container running bash, the container should remain in existence. Remember to `docker commit <CONTINER:TAG>` if you want to save the changes to the image.
