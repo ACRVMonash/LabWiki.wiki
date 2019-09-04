@@ -63,5 +63,4 @@ Eclipse probably wont recognize all of your headers and classes, so right click 
 * Use `Ctrl+Tab` to switch between header and source file and `Ctrl+F6` to switch to recently open files.
 * `Ctrl+click` on an entity (function/class/variable) to see its definition.
 * Right-click -> `Open call hierarchy` to see where a function is called from or a variable is used from.
-* While you are working on code inside a package, build in eclipse, not the command line. If the build fails, you will be able to get to the source of an error by double-clicking it. Building in eclipse also makes sure that eclipse continues to be able to resolve headers and classes. However, you should build in the command line at least after checking out or pulling in git, and before launching an executable.
-* For launch file editing we recommend the *Rinzo xml editor* and for editing yaml files *Yedit*.
+* Use Ctrl + B to build your code. Building in Eclipse lets you double-click to find the source of errors.
