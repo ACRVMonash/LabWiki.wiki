@@ -59,8 +59,8 @@ You should now be able to see your package in eclipse.
 Eclipse probably wont recognize all of your headers and classes, so right click on your project in the "Project Explorer" and click Index > Rebuild. This may take a small while, you'll see a progress bar at the bottom of the window. Once it's done, you should be all set!
 
 ## Tips for using Eclipse (courtesy of Titus Cieslewski)
-* Keep projects that you are not working on closed. This makes eclipse faster.
-* You can use `Ctrl+Tab` to switch between header and source file and `Ctrl+F6` to switch to recently open files.
+* Keeping projects closed that you aren't working on will keep Eclipse faster.
+* Use `Ctrl+Tab` to switch between header and source file and `Ctrl+F6` to switch to recently open files.
 * `Ctrl+click` on an entity (function/class/variable) to see its definition.
 * Right-click -> `Open call hierarchy` to see where a function is called from or a variable is used from.
 * While you are working on code inside a package, build in eclipse, not the command line. If the build fails, you will be able to get to the source of an error by double-clicking it. Building in eclipse also makes sure that eclipse continues to be able to resolve headers and classes. However, you should build in the command line at least after checking out or pulling in git, and before launching an executable.
