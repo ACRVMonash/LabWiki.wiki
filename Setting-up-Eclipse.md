@@ -7,9 +7,8 @@ which eclipse
 ```
 If this returns something, then it looks like you already have Eclipse! Otherwise, make sure to install java:
 ```
-sudo add-apt-repository ppa:webupd8team/java
-sudo apt-get update
-sudo apt-get install oracle-java8-installer
+sudo apt-get install default-jre
+sudo apt-get install default-jdk
 ```
 Now download Eclipse, you can get it at https://www.eclipse.org/downloads/ (just get the suggested latest version). Unzip the downloaded file, the in the terminal go to wherever you downloaded the file to and run the installer with `./eclipse-inst` (or, if you hate terminals just double click on `eclipse-inst`). Choose _Eclipse IDE for C/C++ Developers_. Once you are done with installation, add a symlink of the install to /usr/local with:
 ```
