@@ -34,7 +34,7 @@ Welcome to the LabWiki wiki!
 
 # Software Resources
 ### IDEs
-Installing Eclipse
+[Installing Eclipse](https://github.com/ACRVMonash/LabWiki/wiki/Setting-up-Eclipse)
 
 [Cuda, Nsight Eclipse and the Server Rack](https://github.com/ACRVMonash/LabWiki/wiki/Cuda,-Nsight-Eclipse-and-the-Server-Rack)
 ### ROS
