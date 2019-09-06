@@ -45,7 +45,7 @@ To build an image, you first need a Dockerfile. A Dockerfile specifies the OS ve
 
 #### Creating a Dockerfile
 You can customise the Dockerfile to include installations of whatever you need. 
-- The `FROM` command retrieves the base image to start from (*e.g.* `FROM nvidia/cuda:9.1-cudnn7-devel-ubuntu16.04`)
+- The `FROM` command retrieves the base image to start from (*e.g.* `FROM nvidia/cuda:9.1-cudnn7-devel-ubuntu16.04`). You can find the NVIDIA docker hub repository [here](https://hub.docker.com/u/nvidia).
 - The `RUN` command allows you to run lines as you would in bash (*e.g.* `RUN pip install --upgrade pip`)
 
 For example, to install PyTorch for Python3 to a docker image, add the following lines to the Dockerfile:
