@@ -36,7 +36,7 @@ target_link_libraries(
 
 Here follow a few examples that you can run. In your own code, always make sure you are using the correct datatypes as this can lead to weird errors. HDFql datatypes can be found in the Reference Manual.
 
-## Example 1 - Reading and Writing Data
+### Example 1 - Reading and Writing Data
 
 In this example, we create random amounts of random values and append them to the dataset data/vals a few times. We the read them back again. As you can see, in HDFql we create short scripts, then run them with `HDFql::execute(script)`
 ```
@@ -106,7 +106,7 @@ int main (int argc, const char * argv[]) {
 }
 ```
 
-## Example 2 - Reading and Writing an Image to HDF5
+### Example 2 - Reading and Writing an Image to HDF5
 
 In this example, you need to make sure you have an image called '/tmp/lena.jpg'. Then we will write then read the image to HDF5. This example shows how to use 2 and 3-dimensional data (if you choose to save as 3-channel color image).
 ```
