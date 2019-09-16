@@ -43,4 +43,6 @@ Welcome to the LabWiki wiki!
 [Using ROS and CUDA Together](https://github.com/ACRVMonash/LabWiki/wiki/CUDA-and-ROS)
 ### CUDA
 [Using ROS and CUDA Together](https://github.com/ACRVMonash/LabWiki/wiki/CUDA-and-ROS)
-### Event-Camera Software and Drivers
+
+### HDF5
+[Easily Using HDF5 in C++](https://github.com/ACRVMonash/LabWiki/wiki/Working-with-HDF5---C---and-HDFql)
