@@ -26,6 +26,8 @@ Welcome to the LabWiki wiki!
 
 [Server Fan Control](https://github.com/ACRVMonash/LabWiki/wiki/Server-Fan-Control)
 
+[General Tips and Common Mistakes](https://github.com/ACRVMonash/LabWiki/wiki/Gotchas-and-Handy-Hints)
+
 # Doing Research
 ### Deep Learning
 [First Steps In Deep Learning](https://github.com/ACRVMonash/LabWiki/wiki/First-Steps-In-Deep-Learning)
