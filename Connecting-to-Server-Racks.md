@@ -1,8 +1,8 @@
 # Connecting To Your Account
 ## Through the Terminal
 You can connect to your account through the terminal by typing the command:<br/>
-For GX1: `ssh <YOUR USERNAME>@130.194.248.70`<br/>
-For GX2: `ssh <YOUR USERNAME>@130.194.248.78`<br/>
+For GX1: `ssh <YOUR USERNAME>@130.194.135.37`<br/>
+For GX2: `ssh <YOUR USERNAME>@130.194.130.9`<br/>
 
 Typing out `ssh -X -C <YOUR USERNAME>@130.194.248.70`, you'll get a slight performance increase (-C enables compression) and be able to use graphics such as nautilus (-X enables graphics usage).
 
