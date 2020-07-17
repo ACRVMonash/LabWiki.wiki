@@ -10,12 +10,12 @@ Each user that is not a server admin will **not** be given root access; this is 
 **Steps for the Server Admin**
 
 The server admin should set up a new account by doing the following:
-1) SSH in to an existing account: `ssh <ADMIN USERNAME>@130.194.248.70`
+1) SSH in to an existing account: `ssh <ADMIN USERNAME>@130.194.140.117`
 2) Use the bash terminal to create a new user: `adduser <NAME OF NEW ACCOUNT>`. You'll also need to set a password here, but this can be changed later.
 3) Add the user to the docker group: `usermod -aG docker <NAME OF NEW ACCOUNT>`. This will add the account to the docker group and allow the usage of dockers.
 
 You can test if your account works by trying to connect yourself:
-- For GX1: `ssh <NAME OF NEW ACCOUNT>@130.194.248.70` and entering the password you specified.
-- For GX2 `ssh <NAME OF NEW ACCOUNT>@130.194.248.78` and entering the password you specified.
+- For GX1: `ssh <NAME OF NEW ACCOUNT>@130.194.140.117` and entering the password you specified.
+- For GX2 `ssh <NAME OF NEW ACCOUNT>@130.194.130.9` and entering the password you specified.
 
 Note, if the username on your local machine is the same as your username on the server, you don't need to worry about the `<USERNAME>@<IP>` since it will pass your local username by default.
