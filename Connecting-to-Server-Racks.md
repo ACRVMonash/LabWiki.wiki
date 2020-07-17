@@ -12,5 +12,5 @@ _after_ installing sshpass (`sudo apt-get install sshpass`). Then you will be ab
 
 ## Through Nautilus
 You can also connect to the ssh server directly through nautilus (the default 'Files' program on Ubuntu). 
-Open 'Files' (nautilus) and click on the '+ Other Locations' on the left side-bar. At the bottom of the window should be a panel labelled "connect to server". In this enter `ssh://<YOUR USERNAME>@<IP ADDRESS>`. In this case, use the IP address of the GPU rack, i.e. 130.194.140.117
+Open 'Files' (nautilus) and click on the '+ Other Locations' on the left side-bar. At the bottom of the window should be a panel labelled "connect to server". In this enter `ssh://<YOUR USERNAME>@<IP ADDRESS>`. In this case, use the IP address of the GPU rack, i.e. `130.194.140.117`
 
