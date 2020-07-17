@@ -7,7 +7,7 @@ For GX2: `ssh <YOUR USERNAME>@130.194.130.9`<br/>
 Typing out `ssh -X -C <YOUR USERNAME>@130.194.135.37`, you'll get a slight performance increase (-C enables compression) and be able to use graphics such as nautilus (-X enables graphics usage).
 
 For added convenience, you can add the following alias to your .bashrc file:<br/>
-`alias cr1="sshpass -p <YOUR PASSWORD> ssh -C -X <YOUR USERNAME>@130.194.135.37"`<br/>
+`alias cr1="sshpass -p <YOUR PASSWORD> ssh -C -X <YOUR USERNAME>@130.194.140.117"`<br/>
 _after_ installing sshpass (`sudo apt-get install sshpass`). Then you will be able to connect to the server rack by simply typing `cr1` into the terminal. **Note:** you may need to connect manually first once with ssh before sshpass will work, since there's an initial host verification step which sshpass doesn't seem to handle.
 
 ## Through Nautilus
