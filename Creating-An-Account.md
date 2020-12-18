@@ -1,8 +1,8 @@
 To use the GPU racks, you'll need an account on the machine that you can connect to. You'll need to get someone who already has an account **with root access**, which will be the current server admins. Please contact one of the server admins to set up an account for you.
 
 The current server admins are:
-- Alan Zhu (**Primary**)
-- Rongkai Ma (**Secondary**)
+- Alan Zhu (**Primary**) (tianyu.zhu@monash.edu)
+- Rongkai Ma (**Secondary**) (rongkai.ma@monash.edu)
 
 Each user that is not a server admin will **not** be given root access; this is to ensure that everyone works with the servers in a consistent way (*i.e.* through docker or a virtual environment).
 
