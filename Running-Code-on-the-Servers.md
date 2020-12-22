@@ -48,7 +48,7 @@ E.g.:<br/>
 Note: You can also just put this line inside of your setup script to make things even faster
 
 4) Start a browser and go to `http://twd-gx1.eng.monash.edu:<port number>/`. You can even do this from home, but you'll need to be connected to the Monash VPN. 
-As an aside, if you are running docker containers that are *not* on the server racks here, you can always port forward from the sever to the local machine by typing `ssh -L <port number>:0.0.0.0:<port number> <ip address>` (so for example `ssh -L 8888:0.0.0.0:8888 130.194.248.70`) into a new terminal. Then you can type `http://localhost:<port number>` into your browser for the same result as the above instructions.
+As an aside, if you are running docker containers that are *not* on the server racks here, you can always port forward from the sever to the local machine by typing `ssh -L <port number>:0.0.0.0:<port number> <ip address>` (so for example `ssh -L 8888:0.0.0.0:8888 130.194.132.77`) into a new terminal. Then you can type `http://localhost:<port number>` into your browser for the same result as the above instructions.
 
 <!---### This Seems Complicated!
 Maybe so. You can simplify these steps using bash aliases and including the command to run jupyter in your setup script.---> 
